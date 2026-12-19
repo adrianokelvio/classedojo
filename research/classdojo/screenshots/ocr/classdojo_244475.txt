@@ -1,0 +1,33 @@
+screensdesign
+
+A factory produces two types of products, A and B.
+
+e Each unit of A requires 2 hours of labor and 3 kg of raw
+
+e
+
+Each unit of B requires 3 hours of labor and 2 kg of raw
+
+e The factory has a maximum of 36 labor hours and 30 ke
+
+available per day.
+
+if the factory wants to maximize production while staying within t
+
+is the maximum number of units of A and B they can produce?
+
+Evaluate the sum:
+
+100
+
+» (2n — 1)
+
+i
+
+Solve for x:
+
+So0 ee eee
+
+Retake
+
+Use Photo

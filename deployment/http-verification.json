@@ -1,0 +1,69 @@
+[
+  {
+    "path": "/health",
+    "status": 200,
+    "type": "text/plain; charset=utf-8",
+    "bytes": 16,
+    "body": "classoss-demo-ok"
+  },
+  {
+    "path": "/",
+    "status": 200,
+    "type": "text/html; charset=utf-8",
+    "bytes": 679
+  },
+  {
+    "path": "/mobile/",
+    "status": 200,
+    "type": "text/html; charset=utf-8",
+    "bytes": 1311
+  },
+  {
+    "path": "/ossi.png",
+    "status": 200,
+    "type": "image/png",
+    "bytes": 1164937
+  },
+  {
+    "path": "/ossi-head.png",
+    "status": 200,
+    "type": "image/png",
+    "bytes": 1159074
+  },
+  {
+    "path": "/expressoes.png",
+    "status": 200,
+    "type": "image/png",
+    "bytes": 1712137
+  },
+  {
+    "path": "/assets/index-B8XG_Oux.js",
+    "status": 200,
+    "type": "text/javascript; charset=utf-8",
+    "bytes": 678392
+  },
+  {
+    "path": "/assets/rolldown-runtime-WkwZ5CU-.js",
+    "status": 200,
+    "type": "text/javascript; charset=utf-8",
+    "bytes": 599
+  },
+  {
+    "path": "/assets/index-DRL0IZsU.css",
+    "status": 200,
+    "type": "text/css; charset=utf-8",
+    "bytes": 142710
+  },
+  {
+    "path": "/mobile/favicon.ico",
+    "status": 200,
+    "type": "image/vnd.microsoft.icon",
+    "bytes": 14510
+  },
+  {
+    "path": "/_expo/static/js/web/index-4802c8b56f613455517122ca67401f83.js",
+    "status": 200,
+    "type": "text/javascript; charset=utf-8",
+    "bytes": 846645
+  }
+]

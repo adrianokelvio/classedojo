@@ -1,0 +1,53 @@
+Tod (i
+
+How to help
+
+Strategies
+
+Set up the linear programming
+
+problem correctly
+
+Help your child identify the variables (let A = units
+
+of product A, B = units of product B), write the
+
+objective function (maximize A + B), and list all
+
+constraints as inequalities. For problem 1, the
+
+constraints are: 2A + 3B < 36 (labor hours), 3A + 2B <
+
+30 (raw materials), A > 0, B > 0.
+
+Graph the constraints to find the feasible region
+
+Have your child plot each constraint as a line ona
+
+coordinate plane, then shade the region that
+
+satisfies all constraints simultaneously. The
+
+vertices (corner points) of this region are where
+
+the maximum or minimum value typically occurs.
+
+Evaluate the objective function at corner points
+
+Once the feasible region is identified, calculate
+
+the value of the objective function (A + B) at each
+
+corner point. The point that gives the highest
+
+value is the optimal solution.
+
+Break down summation notation step by step
+
+For problem 2, help your child understand that
+
+¥(2n - 1) from n=1 to 100 means adding up (2(1)-1) +
+
+(2(2)-1) + (2(3)-1) + ... + (2(100)-1). Recognize that this
+
+is the sum of the first JOO odd numbers.

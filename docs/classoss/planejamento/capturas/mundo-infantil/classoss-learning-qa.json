@@ -1,0 +1,9 @@
+{
+  "checks": [
+    "Memória:4/6pares, erro/dica, pausa/retomar, sair cancelar/guardar, recarga mantém escolhas; resultados não ressuscitam nem recreditam.",
+    "Contagem:1–5/6–10, erro e dica sem perda; marcadores também persistem ao sair/recarregar e limpam na próxima rodada.",
+    "Sons:3/5palavras PT-BR nos dois níveis, instrução visual suficiente, pausa, conclusão."
+  ],
+  "completed": 6,
+  "errors": []
+}

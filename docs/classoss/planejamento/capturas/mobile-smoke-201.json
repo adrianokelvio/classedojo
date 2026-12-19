@@ -1,0 +1,2021 @@
+{
+  "date": "2026-10-18T06:58:06.447Z",
+  "surface": "Expo Web mobile at390x844; direct route reload per ID; fictional initial store",
+  "total": 201,
+  "rendered": 201,
+  "failed": [],
+  "overflow": [],
+  "errors": [],
+  "results": [
+    {
+      "id": "ACC-001",
+      "status": "rendered",
+      "ms": 204,
+      "textLength": 263,
+      "title": " · classoss. · Demonstração ·  · ESCOLA, FAMÍLIA E DESCOBERTAS · classoss. · Juntos, a gente · evolui. · Pequenas conquistas, grandes conexões. A escola e a família mais perto de cada desc",
+      "documentOverflow": false,
+      "overflow": [],
+      "errors": []
+    },
+    {
+      "id": "ACC-002",
+      "status": "rendered",
+      "ms": 164,
+      "textLength": 280,
+      "title": " · classoss. · Demonstração ·  · Qual é o seu lugar · nessa história? · Explore as experiências conectadas do Classoss. ·  · Família · Acompanhe cada descoberta ·  ·  · Professor · Cuid",
+      "documentOverflow": false,
+      "overflow": [],
+      "errors": []
+    },
+    {
+      "id": "ACC-003",
+      "status": "rendered",
+      "ms": 162,
+      "textLength": 236,
+      "title": " · classoss. · Demonstração ·  · classoss. · Demonstração · Que bom ter · você por perto. · Use somente dados fictícios. A autenticação real será conectada depois. · E-mail · Senha de exem",
+      "documentOverflow": false,
+      "overflow": [],
+      "errors": []
+    },
+    {
+      "id": "ACC-004",
+      "status": "rendered",
+      "ms": 164,
+      "textLength": 327,
+      "title": " · classoss. · Demonstração ·  · classoss. · Demonstração · Boas conexões · começam aqui. · Use somente dados fictícios. A autenticação real será conectada depois. · Seu nome · E-mail · Ce",
+      "documentOverflow": false,
+      "overflow": [],
+      "errors": []
+    },
+    {
+      "id": "ACC-005",
+      "status": "rendered",
+      "ms": 161,
+      "textLength": 245,
+      "title": " · classoss. · Demonstração ·  · CONFIRMAÇÃO DE ACESSO · Um passo para · ficar mais perto. · Na versão conectada, o código será enviado ao seu contato. Nesta demonstração, use 000000. · Có",
+      "documentOverflow": false,
+      "overflow": [],
+      "errors": []
+    },
+    {
+      "id": "ACC-006",
+      "status": "rendered",
+      "ms": 164,
+      "textLength": 395,
+      "title": " · classoss. · Demonstração ·  · CONEXÃO COM A ESCOLA · Vamos conectar · sua família? · O convite identifica a criança e a escola. A confirmação do vínculo será feita com segurança na vers",
+      "documentOverflow": false,
+      "overflow": [],
+      "errors": []
+    },
+    {
+      "id": "ACC-007",
+      "status": "rendered",
+      "ms": 165,
+      "textLength": 332,
+      "title": " · classoss. · Demonstração ·  · CONFERIR ANTES DE CONECTAR · É essa a conexão · que você esperava? · Lia Martins · 2º ano A · Colégio Jardim · Responsável: Ana Martins · Vínculo de demons",
+      "documentOverflow": false,
+      "overflow": [],
+      "errors": []
+    },
+    {
+      "id": "ACC-008",
+      "status": "rendered",
+      "ms": 160,
+      "textLength": 332,
+      "title": " · classoss. · Demonstração ·  · CONFERIR ANTES DE CONECTAR · É essa a conexão · que você esperava? · Lia Martins · 2º ano A · Colégio Jardim · Responsável: Ana Martins · Vínculo de demons",
+      "documentOverflow": false,
+      "overflow": [],
+      "errors": []
+    },
+    {
+      "id": "ACC-009",
+      "status": "rendered",
+      "ms": 162,
+      "textLength": 171,
+      "title": " · classoss. · Demonstração ·  · classoss. · Demonstração · Vamos recuperar · seu acesso. · O fluxo pode ser explorado sem enviar mensagens. · E-mail · Continuar recuperação · Criar uma co",
+      "documentOverflow": false,
+      "overflow": [],
+      "errors": []
+    },
+    {
+      "id": "ACC-010",
+      "status": "rendered",
+      "ms": 164,
+      "textLength": 190,
+      "title": " · classoss. · Demonstração ·  · Um novo começo · para seu acesso. · Use apenas uma senha fictícia. O protótipo não a armazena. · Nova senha de exemplo ·  · Repita a senha de exemplo ·  ",
+      "documentOverflow": false,
+      "overflow": [],
+      "errors": []
+    },
+    {
+      "id": "ACC-011",
+      "status": "rendered",
+      "ms": 165,
+      "textLength": 282,
+      "title": " · classoss. · Demonstração ·  · ACESSO ADULTO · Seu acesso, · seu controle. ·  · Provedores e segundo fator serão verificados pelo serviço de identidade. Aqui você explora os estados sem",
+      "documentOverflow": false,
+      "overflow": [],
+      "errors": []
+    },
+    {
+      "id": "ACC-012",
+      "status": "rendered",
+      "ms": 162,
+      "textLength": 282,
+      "title": " · classoss. · Demonstração ·  · ACESSO ADULTO · Seu acesso, · seu controle. ·  · Provedores e segundo fator serão verificados pelo serviço de identidade. Aqui você explora os estados sem",
+      "documentOverflow": false,
+      "overflow": [],
+      "errors": []
+    },
+    {
+      "id": "ACC-013",
+      "status": "rendered",
+      "ms": 163,
+      "textLength": 264,
+      "title": " · classoss. · Demonstração ·  · ACESSO ADULTO · Uma confirmação · extra de cuidado. ·  · Provedores e segundo fator serão verificados pelo serviço de identidade. Aqui você explora os est",
+      "documentOverflow": false,
+      "overflow": [],
+      "errors": []
+    },
+    {
+      "id": "ACC-014",
+      "status": "rendered",
+      "ms": 163,
+      "textLength": 293,
+      "title": " · classoss. · Demonstração ·  · ACESSO ADULTO · Seu acesso, · seu controle. ·  · Provedores e segundo fator serão verificados pelo serviço de identidade. Aqui você explora os estados sem",
+      "documentOverflow": false,
+      "overflow": [],
+      "errors": []
+    },
+    {
+      "id": "ACC-015",
+      "status": "rendered",
+      "ms": 164,
+      "textLength": 198,
+      "title": " · classoss. · Demonstração ·  · Agora estamos · mais perto. · Três caminhos para acompanhar as descobertas da Lia. ·  · Conhecer a turma ·  · Ler o primeiro recado ·  · Conversar com a",
+      "documentOverflow": false,
+      "overflow": [],
+      "errors": []
+    },
+    {
+      "id": "ACC-016",
+      "status": "rendered",
+      "ms": 164,
+      "textLength": 298,
+      "title": " · classoss. · Demonstração ·  · VOCÊ DECIDE · Permitir no · momento certo. · Câmera e microfone só serão solicitados quando uma atividade precisar. Notificações ajudam a acompanhar a esco",
+      "documentOverflow": false,
+      "overflow": [],
+      "errors": []
+    },
+    {
+      "id": "ACC-017",
+      "status": "rendered",
+      "ms": 167,
+      "textLength": 234,
+      "title": " · classoss. · Demonstração ·  · Vamos conferir · esse convite? · O código pode ter expirado, ter sido usado ou precisar de uma nova confirmação. Isso não indica que a criança perdeu seu l",
+      "documentOverflow": false,
+      "overflow": [],
+      "errors": []
+    },
+    {
+      "id": "ACC-018",
+      "status": "rendered",
+      "ms": 165,
+      "textLength": 323,
+      "title": " · classoss. · Demonstração ·  · Um espaço só · para descobrir. · Um adulto acompanha a entrega do aparelho. A criança vai ver apenas suas atividades, o Ossi e os jogos. · Na demonstração,",
+      "documentOverflow": false,
+      "overflow": [],
+      "errors": []
+    },
+    {
+      "id": "ADM-001",
+      "status": "rendered",
+      "ms": 162,
+      "textLength": 350,
+      "title": " · classoss. · Demonstração ·  · OPERAÇÃO · Central de operação · Priorizar filas sem exibir conteúdo infantil · Buscar neste espaço · Colégio Jardim · Comunidade ativa ·  · Escola das Ár",
+      "documentOverflow": false,
+      "overflow": [],
+      "errors": []
+    },
+    {
+      "id": "ADM-002",
+      "status": "rendered",
+      "ms": 163,
+      "textLength": 417,
+      "title": " · classoss. · Demonstração ·  · ESCOLAS · Diretório institucional reduzido · Localizar a instituição do atendimento · Buscar neste espaço · Colégio Jardim · Comunidade ativa ·  · Escola ",
+      "documentOverflow": false,
+      "overflow": [],
+      "errors": []
+    },
+    {
+      "id": "ADM-003",
+      "status": "rendered",
+      "ms": 164,
+      "textLength": 399,
+      "title": " · classoss. · Demonstração ·  · ESCOLAS · Ficha operacional da escola · Diagnosticar configuração e implantação · Buscar neste espaço · Colégio Jardim · Comunidade ativa ·  · Escola das ",
+      "documentOverflow": false,
+      "overflow": [],
+      "errors": []
+    },
+    {
+      "id": "ADM-004",
+      "status": "rendered",
+      "ms": 163,
+      "textLength": 374,
+      "title": " · classoss. · Demonstração ·  · SUPORTE · Fila de atendimentos · Distribuir atendimento com escopo · Buscar neste espaço · Colégio Jardim · Comunidade ativa ·  · Escola das Árvores · Pre",
+      "documentOverflow": false,
+      "overflow": [],
+      "errors": []
+    },
+    {
+      "id": "ADM-005",
+      "status": "rendered",
+      "ms": 164,
+      "textLength": 390,
+      "title": " · classoss. · Demonstração ·  · SUPORTE · Detalhe do atendimento · Resolver problema com evidência mínima · Buscar neste espaço · Colégio Jardim · Comunidade ativa ·  · Escola das Árvore",
+      "documentOverflow": false,
+      "overflow": [],
+      "errors": []
+    },
+    {
+      "id": "ADM-006",
+      "status": "rendered",
+      "ms": 163,
+      "textLength": 328,
+      "title": " · classoss. · Demonstração ·  · ACESSO PRIVILEGIADO · Solicitar acesso temporário · Formalizar necessidade de dado protegido · Título ou nome · Detalhes · Colégio Jardim · 2026 · Solicita",
+      "documentOverflow": false,
+      "overflow": [],
+      "errors": []
+    },
+    {
+      "id": "ADM-007",
+      "status": "rendered",
+      "ms": 163,
+      "textLength": 439,
+      "title": " · classoss. · Demonstração ·  · ACESSO PRIVILEGIADO · Aprovar acesso temporário · Decidir elevação estritamente necessária · Buscar neste espaço · Colégio Jardim · Comunidade ativa ·  · ",
+      "documentOverflow": false,
+      "overflow": [],
+      "errors": []
+    },
+    {
+      "id": "ADM-008",
+      "status": "rendered",
+      "ms": 162,
+      "textLength": 441,
+      "title": " · classoss. · Demonstração ·  · ACESSO PRIVILEGIADO · Sessão assistida controlada · Atender preservando ator real e limite · Buscar neste espaço · Colégio Jardim · Comunidade ativa ·  · ",
+      "documentOverflow": false,
+      "overflow": [],
+      "errors": []
+    },
+    {
+      "id": "ADM-009",
+      "status": "rendered",
+      "ms": 167,
+      "textLength": 348,
+      "title": " · classoss. · Demonstração ·  · AUDITORIA · Explorar trilha de ações · Investigar e demonstrar acesso e decisões · Buscar neste espaço · Colégio Jardim · Comunidade ativa ·  · Escola das",
+      "documentOverflow": false,
+      "overflow": [],
+      "errors": []
+    },
+    {
+      "id": "ADM-010",
+      "status": "rendered",
+      "ms": 166,
+      "textLength": 369,
+      "title": " · classoss. · Demonstração ·  · IDENTIDADES INTERNAS · Operadores da plataforma · Administrar pessoas que operam o serviço · Buscar neste espaço · Colégio Jardim · Comunidade ativa ·  · ",
+      "documentOverflow": false,
+      "overflow": [],
+      "errors": []
+    },
+    {
+      "id": "ADM-011",
+      "status": "rendered",
+      "ms": 166,
+      "textLength": 343,
+      "title": " · classoss. · Demonstração ·  · AUTORIZAÇÃO INTERNA · Papéis e escopos internos · Manter separação de funções · Buscar neste espaço · Colégio Jardim · Comunidade ativa ·  · Escola das Ár",
+      "documentOverflow": false,
+      "overflow": [],
+      "errors": []
+    },
+    {
+      "id": "ADM-012",
+      "status": "rendered",
+      "ms": 165,
+      "textLength": 385,
+      "title": " · classoss. · Demonstração ·  · PROTEÇÃO INFANTIL · Fila de denúncias · Priorizar risco e atribuir análise · Buscar neste espaço · Colégio Jardim · Comunidade ativa ·  · Escola das Árvor",
+      "documentOverflow": false,
+      "overflow": [],
+      "errors": []
+    },
+    {
+      "id": "ADM-013",
+      "status": "rendered",
+      "ms": 167,
+      "textLength": 403,
+      "title": " · classoss. · Demonstração ·  · PROTEÇÃO INFANTIL · Análise de denúncia e recurso · Decidir proteção com evidência restrita · Buscar neste espaço · Colégio Jardim · Comunidade ativa ·  ·",
+      "documentOverflow": false,
+      "overflow": [],
+      "errors": []
+    },
+    {
+      "id": "ADM-014",
+      "status": "rendered",
+      "ms": 164,
+      "textLength": 361,
+      "title": " · classoss. · Demonstração ·  · SEGURANÇA · Alertas e detecção de abuso · Investigar sinais sem telemetria de conteúdo · Buscar neste espaço · Colégio Jardim · Comunidade ativa ·  · Esco",
+      "documentOverflow": false,
+      "overflow": [],
+      "errors": []
+    },
+    {
+      "id": "ADM-015",
+      "status": "rendered",
+      "ms": 163,
+      "textLength": 367,
+      "title": " · classoss. · Demonstração ·  · INCIDENTES · Coordenação de incidente · Conter e comunicar incidente com responsabilidade · Buscar neste espaço · Colégio Jardim · Comunidade ativa ·  · E",
+      "documentOverflow": false,
+      "overflow": [],
+      "errors": []
+    },
+    {
+      "id": "ADM-016",
+      "status": "rendered",
+      "ms": 163,
+      "textLength": 353,
+      "title": " · classoss. · Demonstração ·  · DISPONIBILIDADE · Saúde e metas do serviço · Medir experiência e prioridades operacionais · Buscar neste espaço · Colégio Jardim · Comunidade ativa ·  · E",
+      "documentOverflow": false,
+      "overflow": [],
+      "errors": []
+    },
+    {
+      "id": "ADM-017",
+      "status": "rendered",
+      "ms": 161,
+      "textLength": 371,
+      "title": " · classoss. · Demonstração ·  · NOTIFICAÇÕES · Entrega e falhas de notificação · Diagnosticar recados sem vazar seu conteúdo · Buscar neste espaço · Colégio Jardim · Comunidade ativa ·  ",
+      "documentOverflow": false,
+      "overflow": [],
+      "errors": []
+    },
+    {
+      "id": "ADM-018",
+      "status": "rendered",
+      "ms": 161,
+      "textLength": 413,
+      "title": " · classoss. · Demonstração ·  · MOVIMENTAÇÃO DE DADOS · Lotes de importação · Controlar revisão e falhas de cadastro em lote · Buscar neste espaço · Colégio Jardim · Comunidade ativa ·  ",
+      "documentOverflow": false,
+      "overflow": [],
+      "errors": []
+    },
+    {
+      "id": "ADM-019",
+      "status": "rendered",
+      "ms": 163,
+      "textLength": 392,
+      "title": " · classoss. · Demonstração ·  · MOVIMENTAÇÃO DE DADOS · Jobs de exportação · Controlar saída de dados do escopo aprovado · Buscar neste espaço · Colégio Jardim · Comunidade ativa ·  · Es",
+      "documentOverflow": false,
+      "overflow": [],
+      "errors": []
+    },
+    {
+      "id": "ADM-020",
+      "status": "rendered",
+      "ms": 163,
+      "textLength": 418,
+      "title": " · classoss. · Demonstração ·  · CICLO DE DADOS · Regras de retenção e preservação · Definir prazo e exceção por categoria · Buscar neste espaço · Colégio Jardim · Comunidade ativa ·  · E",
+      "documentOverflow": false,
+      "overflow": [],
+      "errors": []
+    },
+    {
+      "id": "ADM-021",
+      "status": "rendered",
+      "ms": 163,
+      "textLength": 432,
+      "title": " · classoss. · Demonstração ·  · CICLO DE DADOS · Fila de eliminação e comprovação · Executar descarte com tratamento de exceções · Buscar neste espaço · Colégio Jardim · Comunidade ativa ",
+      "documentOverflow": false,
+      "overflow": [],
+      "errors": []
+    },
+    {
+      "id": "ADM-022",
+      "status": "rendered",
+      "ms": 165,
+      "textLength": 403,
+      "title": " · classoss. · Demonstração ·  · CONTINUIDADE · Catálogo de backups · Demonstrar cópias verificáveis e restritas · Buscar neste espaço · Colégio Jardim · Comunidade ativa ·  · Escola das ",
+      "documentOverflow": false,
+      "overflow": [],
+      "errors": []
+    },
+    {
+      "id": "ADM-023",
+      "status": "rendered",
+      "ms": 162,
+      "textLength": 409,
+      "title": " · classoss. · Demonstração ·  · CONTINUIDADE · Plano de restauração e DR · Ensaiar e aprovar recuperação antes de produção · Buscar neste espaço · Colégio Jardim · Comunidade ativa ·  · ",
+      "documentOverflow": false,
+      "overflow": [],
+      "errors": []
+    },
+    {
+      "id": "ADM-024",
+      "status": "rendered",
+      "ms": 163,
+      "textLength": 352,
+      "title": " · classoss. · Demonstração ·  · GOVERNANÇA · Fornecedores e regiões de dados · Manter cadeia de tratamento conhecida · Buscar neste espaço · Colégio Jardim · Comunidade ativa ·  · Escola",
+      "documentOverflow": false,
+      "overflow": [],
+      "errors": []
+    },
+    {
+      "id": "ADM-025",
+      "status": "rendered",
+      "ms": 164,
+      "textLength": 401,
+      "title": " · classoss. · Demonstração ·  · MUDANÇAS · Flags e liberação por escola · Liberar recurso de forma reversível · Buscar neste espaço · Colégio Jardim · Comunidade ativa ·  · Escola das Ár",
+      "documentOverflow": false,
+      "overflow": [],
+      "errors": []
+    },
+    {
+      "id": "ADM-026",
+      "status": "rendered",
+      "ms": 160,
+      "textLength": 351,
+      "title": " · classoss. · Demonstração ·  · INTEGRAÇÕES · Credenciais e saúde de integrações · Gerir escopos sem revelar segredo · Buscar neste espaço · Colégio Jardim · Comunidade ativa ·  · Escola",
+      "documentOverflow": false,
+      "overflow": [],
+      "errors": []
+    },
+    {
+      "id": "ADM-027",
+      "status": "rendered",
+      "ms": 162,
+      "textLength": 407,
+      "title": " · classoss. · Demonstração ·  · MUDANÇAS · Porta de liberação do piloto · Reunir evidências antes de dados reais · Buscar neste espaço · Colégio Jardim · Comunidade ativa ·  · Escola das",
+      "documentOverflow": false,
+      "overflow": [],
+      "errors": []
+    },
+    {
+      "id": "ALU-001",
+      "status": "rendered",
+      "ms": 162,
+      "textLength": 312,
+      "title": " · classoss. · Demonstração ·  · UM TEMPO PARA DESCOBRIR · Oi! O Ossi · está por aqui. · Aprender, criar e cuidar 🌱 · Seu cantinho de pequenas descobertas começa aqui. ·  · Usar meu cart",
+      "documentOverflow": false,
+      "overflow": [],
+      "errors": []
+    },
+    {
+      "id": "ALU-002",
+      "status": "rendered",
+      "ms": 163,
+      "textLength": 298,
+      "title": " · classoss. · Demonstração ·  · MEU MUNDO CLASSOSS · Seu cartão abre o caminho. · Nesta demonstração não vamos abrir a câmera. Use o cartão ilustrado abaixo. ·  · CARTÃO DE EXEMPLO · OSS",
+      "documentOverflow": false,
+      "overflow": [],
+      "errors": []
+    },
+    {
+      "id": "ALU-003",
+      "status": "rendered",
+      "ms": 163,
+      "textLength": 320,
+      "title": " · classoss. · Demonstração ·  · MEU MUNDO CLASSOSS · Um código para entrar. · Peça seu cartão a um adulto. Para brincar nesta demonstração, use OSSI2026. · Meu código de exemplo · Conferi",
+      "documentOverflow": false,
+      "overflow": [],
+      "errors": []
+    },
+    {
+      "id": "ALU-004",
+      "status": "rendered",
+      "ms": 163,
+      "textLength": 528,
+      "title": " · classoss. · Demonstração ·  · MEU MUNDO CLASSOSS · Um adulto prepara. A criança descobre. · Confira o perfil e entregue o aparelho para um momento com o Ossi. · LM · Lia · 2º ano A · Co",
+      "documentOverflow": false,
+      "overflow": [],
+      "errors": []
+    },
+    {
+      "id": "ALU-005",
+      "status": "rendered",
+      "ms": 163,
+      "textLength": 206,
+      "title": " · classoss. · Demonstração ·  · MEU MUNDO CLASSOSS · Este é você? · Confira antes de abrir seu cantinho. · L · Lia · Turma 2º ano A · Colégio Jardim · exemplo · Sou eu! → · Esse não sou e",
+      "documentOverflow": false,
+      "overflow": [],
+      "errors": []
+    },
+    {
+      "id": "ALU-006",
+      "status": "rendered",
+      "ms": 166,
+      "textLength": 330,
+      "title": " · classoss. · Demonstração ·  · MEU MUNDO CLASSOSS · Onde vamos descobrir hoje? · Só os contextos fictícios deste perfil aparecem aqui. · CJ · Colégio Jardim · 2º ano A ·  · AE · Ateliê ",
+      "documentOverflow": false,
+      "overflow": [],
+      "errors": []
+    },
+    {
+      "id": "ALU-007",
+      "status": "rendered",
+      "ms": 165,
+      "textLength": 330,
+      "title": " · classoss. · Demonstração ·  · OI, EU SOU O OSSI · Vamos descobrir · juntos? · Aqui você pode criar uma ideia, reencontrar um trabalho e brincar no seu ritmo. · Não precisa acertar de pr",
+      "documentOverflow": false,
+      "overflow": [],
+      "errors": []
+    },
+    {
+      "id": "ALU-008",
+      "status": "rendered",
+      "ms": 168,
+      "textLength": 451,
+      "title": " · classoss. · Demonstração ·  · UM NOVO JEITO DE DESCOBRIR · Oi, Lia! ☀️ · L · Colégio Jardim · 2º ano A ⌄ · BEM DO SEU JEITO · Que ideia vamos · cultivar hoje? · Um passo, uma pergunta, ",
+      "documentOverflow": false,
+      "overflow": [],
+      "errors": []
+    },
+    {
+      "id": "ALU-009",
+      "status": "rendered",
+      "ms": 160,
+      "textLength": 303,
+      "title": " · classoss. · Demonstração ·  · MEU MUNDO CLASSOSS · O que vamos descobrir? · Cada trabalho pode começar com uma pequena ideia. ·  · O caminho de uma sementinha · Desenho ou foto · Posso",
+      "documentOverflow": false,
+      "overflow": [],
+      "errors": []
+    },
+    {
+      "id": "ALU-010",
+      "status": "rendered",
+      "ms": 163,
+      "textLength": 547,
+      "title": " · classoss. · Demonstração ·  · MEU MUNDO CLASSOSS · O caminho de uma sementinha · Um convite da Profa. Marina · dados de exemplo · 🌱 · 🌿 · 🌼 · 🌱 · Vamos observar? · Observe uma plant",
+      "documentOverflow": false,
+      "overflow": [],
+      "errors": []
+    },
+    {
+      "id": "ALU-011",
+      "status": "rendered",
+      "ms": 163,
+      "textLength": 427,
+      "title": " · classoss. · Demonstração ·  · MEU MUNDO CLASSOSS · Como quero contar? · Uma ideia pode aparecer de muitos jeitos. · 🖍️ · Desenhar · Traços, cores e formas · 🪴 · Uma imagem · Ver opção",
+      "documentOverflow": false,
+      "overflow": [],
+      "errors": []
+    },
+    {
+      "id": "ALU-012",
+      "status": "rendered",
+      "ms": 162,
+      "textLength": 365,
+      "title": " · classoss. · Demonstração ·  · Minha ideia no papel · Desenhe com o dedo. Também dá para colocar uma forma sem arrastar. · Seu desenho aparece aqui · ✓ · Fino · Médio · Grosso ·  · Desf",
+      "documentOverflow": false,
+      "overflow": [],
+      "errors": []
+    },
+    {
+      "id": "ALU-013",
+      "status": "rendered",
+      "ms": 163,
+      "textLength": 337,
+      "title": " · classoss. · Demonstração ·  · MEU MUNDO CLASSOSS · Uma imagem da descoberta · A câmera não está conectada a esta demonstração. ·  · Não vamos fotografar agora. · Você pode desenhar ou ",
+      "documentOverflow": false,
+      "overflow": [],
+      "errors": []
+    },
+    {
+      "id": "ALU-014",
+      "status": "rendered",
+      "ms": 162,
+      "textLength": 325,
+      "title": " · classoss. · Demonstração ·  · MEU MUNDO CLASSOSS · Uma ideia com a sua voz · Nesta demonstração, o microfone fica desligado. ·  · Vamos contar de outro jeito? · Você pode falar com um ",
+      "documentOverflow": false,
+      "overflow": [],
+      "errors": []
+    },
+    {
+      "id": "ALU-015",
+      "status": "rendered",
+      "ms": 164,
+      "textLength": 315,
+      "title": " · classoss. · Demonstração ·  · MEU MUNDO CLASSOSS · Palavras para uma ideia · Pode escrever sozinho ou com alguém ao seu lado. · Minha descoberta de exemplo · Use só uma história fictíci",
+      "documentOverflow": false,
+      "overflow": [],
+      "errors": []
+    },
+    {
+      "id": "ALU-016",
+      "status": "rendered",
+      "ms": 146,
+      "textLength": 385,
+      "title": " · classoss. · Demonstração ·  · MEU MUNDO CLASSOSS · Olha o que eu fiz! · Seu trabalho merece um momento para olhar com calma. · Sua ideia começa aqui · Escolha uma forma de contar sua de",
+      "documentOverflow": false,
+      "overflow": [],
+      "errors": []
+    },
+    {
+      "id": "ALU-017",
+      "status": "rendered",
+      "ms": 164,
+      "textLength": 286,
+      "title": " · classoss. · Demonstração ·  · MEU MUNDO CLASSOSS · Meu trabalho está aqui. · Um envio de demonstração, com cada etapa no seu lugar. · ✓ · Meu trabalho · ✓ · Com meu professor · 3 · Depo",
+      "documentOverflow": false,
+      "overflow": [],
+      "errors": []
+    },
+    {
+      "id": "ALU-018",
+      "status": "rendered",
+      "ms": 163,
+      "textLength": 244,
+      "title": " · classoss. · Demonstração ·  · MEU MUNDO CLASSOSS · Meus trabalhos · Cada ideia tem um pedacinho de você. · 🌱 · 🌿 · 🌼 · 🌱 · Um cantinho que cresce · Vivência ilustrativa da turma · j",
+      "documentOverflow": false,
+      "overflow": [],
+      "errors": []
+    },
+    {
+      "id": "ALU-019",
+      "status": "rendered",
+      "ms": 164,
+      "textLength": 327,
+      "title": " · classoss. · Demonstração ·  · MEU MUNDO CLASSOSS · O caminho de uma sementinha · Um trabalho para rever e conversar. · 🌱 · 🌿 · 🌼 · 🌱 · M · Profa. Marina · Mensagem fictícia sobre a ",
+      "documentOverflow": false,
+      "overflow": [],
+      "errors": []
+    },
+    {
+      "id": "ALU-020",
+      "status": "rendered",
+      "ms": 163,
+      "textLength": 646,
+      "title": " · classoss. · Demonstração ·  · MEU MUNDO CLASSOSS · Coisas da nossa turma · Vivências escolhidas pelo professor para este mural de exemplo. · Na turma · Nossa horta ganhou vida! 🌱 · 🌱 ",
+      "documentOverflow": false,
+      "overflow": [],
+      "errors": []
+    },
+    {
+      "id": "ALU-021",
+      "status": "rendered",
+      "ms": 164,
+      "textLength": 466,
+      "title": " · classoss. · Demonstração ·  · MEU MUNDO CLASSOSS · Minhas descobertas · Um caminho pessoal. Sem comparação com ninguém. · Cada tentativa conta. · Pedir ajuda também faz parte. · 🌱 Cuid",
+      "documentOverflow": false,
+      "overflow": [],
+      "errors": []
+    },
+    {
+      "id": "ALU-022",
+      "status": "rendered",
+      "ms": 163,
+      "textLength": 507,
+      "title": " · classoss. · Demonstração ·  · MEU MUNDO CLASSOSS · Meu caminho · Ele continua aqui mesmo quando você faz uma pausa. · Um passo de cada vez. · Observar, experimentar e tentar de outro je",
+      "documentOverflow": false,
+      "overflow": [],
+      "errors": []
+    },
+    {
+      "id": "ALU-023",
+      "status": "rendered",
+      "ms": 163,
+      "textLength": 373,
+      "title": " · classoss. · Demonstração ·  · MEU MUNDO CLASSOSS · Meu cantinho com o Ossi · Aqui sempre tem espaço para uma nova ideia. · 🌿 · FAIXA BRANCA · APRENDER SEMPRE · 120 sementes* ·  · Esco",
+      "documentOverflow": false,
+      "overflow": [],
+      "errors": []
+    },
+    {
+      "id": "ALU-024",
+      "status": "rendered",
+      "ms": 166,
+      "textLength": 560,
+      "title": " · classoss. · Demonstração ·  · MEU MUNDO CLASSOSS · Pequenos detalhes, grandes ideias. · Todos estes objetos de exemplo já estão disponíveis. Sem compra e sem sorteio. · O Ossi continua ",
+      "documentOverflow": false,
+      "overflow": [],
+      "errors": []
+    },
+    {
+      "id": "ALU-025",
+      "status": "rendered",
+      "ms": 148,
+      "textLength": 282,
+      "title": " · classoss. · Demonstração ·  · MEU MUNDO CLASSOSS · Um lugar do meu jeito · Aqui sempre tem espaço para uma nova ideia. · 🌿 · Escolher a cor do canto · ✓ · Menta · Creme · Folha · Sua e",
+      "documentOverflow": false,
+      "overflow": [],
+      "errors": []
+    },
+    {
+      "id": "ALU-026",
+      "status": "rendered",
+      "ms": 162,
+      "textLength": 538,
+      "title": " · classoss. · Demonstração ·  · MEU MUNDO CLASSOSS · Meus objetos · Todos estes objetos de exemplo já estão disponíveis. Sem compra e sem sorteio. · O Ossi continua o mesmo. · Kimono bran",
+      "documentOverflow": false,
+      "overflow": [],
+      "errors": []
+    },
+    {
+      "id": "ALU-027",
+      "status": "rendered",
+      "ms": 162,
+      "textLength": 405,
+      "title": " · classoss. · Demonstração ·  · MEU MUNDO CLASSOSS · Nosso jardim · Cada pessoa pode participar de um jeito. O jardim é de toda a turma. · 🌱 · 🌿 · 🌼 · 🌱 · Um cuidado de cada vez. · ✓ ",
+      "documentOverflow": false,
+      "overflow": [],
+      "errors": []
+    },
+    {
+      "id": "ALU-028",
+      "status": "rendered",
+      "ms": 162,
+      "textLength": 310,
+      "title": " · classoss. · Demonstração ·  · UMA HISTÓRIA DO OSSI · 1 DE 3 · 🌱 · Ossi e a sementinha · Ossi encontrou um vasinho vazio. “O que será que pode crescer aqui?”, perguntou. Um amigo trouxe",
+      "documentOverflow": false,
+      "overflow": [],
+      "errors": []
+    },
+    {
+      "id": "ALU-029",
+      "status": "rendered",
+      "ms": 150,
+      "textLength": 643,
+      "title": " · classoss. · Demonstração ·  · MEU MUNDO CLASSOSS · Meu jeito de usar · Podemos deixar esta área mais confortável para você. · Textos maiores · Aumenta títulos e textos desta área infant",
+      "documentOverflow": false,
+      "overflow": [],
+      "errors": []
+    },
+    {
+      "id": "ALU-030",
+      "status": "rendered",
+      "ms": 163,
+      "textLength": 384,
+      "title": " · classoss. · Demonstração ·  · MEU MUNDO CLASSOSS · Tudo bem pedir companhia. · Você pode continuar depois ou chamar alguém que esteja com você. ·  · Quero pedir ajuda · Terminei — sair",
+      "documentOverflow": false,
+      "overflow": [],
+      "errors": []
+    },
+    {
+      "id": "ESC-001",
+      "status": "rendered",
+      "ms": 181,
+      "textLength": 370,
+      "title": " · classoss. · Demonstração ·  · GESTÃO · Hoje da escola · Priorizar pendências conforme função · Buscar neste espaço · Lia Martins · 2º ano A ·  · Noah Lima · 2º ano A ·  · Sofia Alves ",
+      "documentOverflow": false,
+      "overflow": [],
+      "errors": []
+    },
+    {
+      "id": "ESC-002",
+      "status": "rendered",
+      "ms": 162,
+      "textLength": 413,
+      "title": " · classoss. · Demonstração ·  · CONFIGURAÇÃO · Dados da escola e canais oficiais · Manter identidade institucional e formas de contato · Buscar neste espaço · Lia Martins · 2º ano A ·  ·",
+      "documentOverflow": false,
+      "overflow": [],
+      "errors": []
+    },
+    {
+      "id": "ESC-003",
+      "status": "rendered",
+      "ms": 163,
+      "textLength": 487,
+      "title": " · classoss. · Demonstração ·  · ESTRUTURA · Anos letivos períodos e dias letivos · Definir o calendário que orienta matrículas e presença · Buscar neste espaço · Lia Martins · 2º ano A · ",
+      "documentOverflow": false,
+      "overflow": [],
+      "errors": []
+    },
+    {
+      "id": "ESC-004",
+      "status": "rendered",
+      "ms": 165,
+      "textLength": 498,
+      "title": " · classoss. · Demonstração ·  · ESTRUTURA · Segmentos séries turnos e grade de sessões · Organizar educação infantil e anos iniciais sem supor grade única · Buscar neste espaço · Lia Mart",
+      "documentOverflow": false,
+      "overflow": [],
+      "errors": []
+    },
+    {
+      "id": "ESC-005",
+      "status": "rendered",
+      "ms": 164,
+      "textLength": 462,
+      "title": " · classoss. · Demonstração ·  · TURMAS · Diretório de turmas · Localizar turmas ativas preparatórias e históricas · Buscar neste espaço · Lia Martins · 2º ano A ·  · Noah Lima · 2º ano A",
+      "documentOverflow": false,
+      "overflow": [],
+      "errors": []
+    },
+    {
+      "id": "ESC-006",
+      "status": "rendered",
+      "ms": 162,
+      "textLength": 317,
+      "title": " · classoss. · Demonstração ·  · TURMAS · Criar e editar turma · Preparar uma turma institucional com dados consistentes · Nome da turma · Detalhes · Colégio Jardim · 2026 · Revisar e salv",
+      "documentOverflow": false,
+      "overflow": [],
+      "errors": []
+    },
+    {
+      "id": "ESC-007",
+      "status": "rendered",
+      "ms": 162,
+      "textLength": 479,
+      "title": " · classoss. · Demonstração ·  · TURMAS · Gestão da turma e atribuições · Administrar matrículas equipe e continuidade da turma · Buscar neste espaço · Lia Martins · 2º ano A ·  · Noah Li",
+      "documentOverflow": false,
+      "overflow": [],
+      "errors": []
+    },
+    {
+      "id": "ESC-008",
+      "status": "rendered",
+      "ms": 162,
+      "textLength": 468,
+      "title": " · classoss. · Demonstração ·  · ALUNOS · Diretório escolar de crianças · Encontrar cadastro sem criar duplicação ou acesso cruzado · Buscar neste espaço · Lia Martins · 2º ano A ·  · Noa",
+      "documentOverflow": false,
+      "overflow": [],
+      "errors": []
+    },
+    {
+      "id": "ESC-009",
+      "status": "rendered",
+      "ms": 162,
+      "textLength": 314,
+      "title": " · classoss. · Demonstração ·  · ALUNOS · Cadastro mínimo da criança · Manter identificação escolar necessária e verificável · Nome de uso da criança · Detalhes · Colégio Jardim · 2026 · R",
+      "documentOverflow": false,
+      "overflow": [],
+      "errors": []
+    },
+    {
+      "id": "ESC-010",
+      "status": "rendered",
+      "ms": 164,
+      "textLength": 409,
+      "title": " · classoss. · Demonstração ·  · MATRÍCULA · Matrícula rematrícula e enturmação · Vincular criança à turma com vigência e histórico · Buscar neste espaço · Lia Martins · 2º ano A ·  · Noa",
+      "documentOverflow": false,
+      "overflow": [],
+      "errors": []
+    },
+    {
+      "id": "ESC-011",
+      "status": "rendered",
+      "ms": 197,
+      "textLength": 479,
+      "title": " · classoss. · Demonstração ·  · FAMÍLIAS · Vínculos familiares e restrições de acesso · Definir acesso de cada adulto sem expor outro vínculo · Buscar neste espaço · Lia Martins · 2º ano ",
+      "documentOverflow": false,
+      "overflow": [],
+      "errors": []
+    },
+    {
+      "id": "ESC-012",
+      "status": "rendered",
+      "ms": 162,
+      "textLength": 487,
+      "title": " · classoss. · Demonstração ·  · FAMÍLIAS · Convites e pedidos de conexão · Resolver entradas pendentes com destinatário certo · Buscar neste espaço · Lia Martins · 2º ano A ·  · Noah Lim",
+      "documentOverflow": false,
+      "overflow": [],
+      "errors": []
+    },
+    {
+      "id": "ESC-013",
+      "status": "rendered",
+      "ms": 163,
+      "textLength": 511,
+      "title": " · classoss. · Demonstração ·  · EQUIPE · Diretório de profissionais · Controlar equipe ativa pendente e desligada · Buscar neste espaço · Lia Martins · 2º ano A ·  · Noah Lima · 2º ano A",
+      "documentOverflow": false,
+      "overflow": [],
+      "errors": []
+    },
+    {
+      "id": "ESC-014",
+      "status": "rendered",
+      "ms": 259,
+      "textLength": 381,
+      "title": " · classoss. · Demonstração ·  · EQUIPE · Convidar aprovar e conceder capacidades · Dar acesso profissional com mínimo necessário · Nome do profissional · Detalhes · Colégio Jardim · 2026 ",
+      "documentOverflow": false,
+      "overflow": [],
+      "errors": []
+    },
+    {
+      "id": "ESC-015",
+      "status": "rendered",
+      "ms": 163,
+      "textLength": 538,
+      "title": " · classoss. · Demonstração ·  · EQUIPE · Substituição transferência de responsabilidade e saída · Garantir continuidade sem herdar mensagens indevidamente · Buscar neste espaço · Lia Mart",
+      "documentOverflow": false,
+      "overflow": [],
+      "errors": []
+    },
+    {
+      "id": "ESC-016",
+      "status": "rendered",
+      "ms": 166,
+      "textLength": 504,
+      "title": " · classoss. · Demonstração ·  · IMPORTAÇÃO · Importar CSV e mapear campos · Preparar entrada em lote sem alterações invisíveis · Buscar neste espaço · Lia Martins · 2º ano A ·  · Noah Li",
+      "documentOverflow": false,
+      "overflow": [],
+      "errors": []
+    },
+    {
+      "id": "ESC-017",
+      "status": "rendered",
+      "ms": 163,
+      "textLength": 508,
+      "title": " · classoss. · Demonstração ·  · IMPORTAÇÃO · Prévia erros e impacto do lote · Conferir cada criação atualização e impedimento · Buscar neste espaço · Lia Martins · 2º ano A ·  · Noah Lim",
+      "documentOverflow": false,
+      "overflow": [],
+      "errors": []
+    },
+    {
+      "id": "ESC-018",
+      "status": "rendered",
+      "ms": 165,
+      "textLength": 487,
+      "title": " · classoss. · Demonstração ·  · IMPORTAÇÃO · Resultado histórico e desfazer lote · Ver o que mudou e reverter mudanças seguras · Buscar neste espaço · Lia Martins · 2º ano A ·  · Noah Li",
+      "documentOverflow": false,
+      "overflow": [],
+      "errors": []
+    },
+    {
+      "id": "ESC-019",
+      "status": "rendered",
+      "ms": 163,
+      "textLength": 486,
+      "title": " · classoss. · Demonstração ·  · CICLO ESCOLAR · Transferências mudança de turma e desligamentos · Encerrar ou mover vínculo sem transportar dados indevidos · Buscar neste espaço · Lia Mar",
+      "documentOverflow": false,
+      "overflow": [],
+      "errors": []
+    },
+    {
+      "id": "ESC-020",
+      "status": "rendered",
+      "ms": 162,
+      "textLength": 490,
+      "title": " · classoss. · Demonstração ·  · CICLO ESCOLAR · Encerramento e virada do ano · Congelar histórico e preparar o próximo ciclo de forma revisável · Buscar neste espaço · Lia Martins · 2º an",
+      "documentOverflow": false,
+      "overflow": [],
+      "errors": []
+    },
+    {
+      "id": "ESC-021",
+      "status": "rendered",
+      "ms": 162,
+      "textLength": 496,
+      "title": " · classoss. · Demonstração ·  · COMUNICAÇÃO · Central de comunicados da escola · Controlar avisos institucionais e seus estados · Buscar neste espaço · Lia Martins · 2º ano A ·  · Noah L",
+      "documentOverflow": false,
+      "overflow": [],
+      "errors": []
+    },
+    {
+      "id": "ESC-022",
+      "status": "rendered",
+      "ms": 163,
+      "textLength": 361,
+      "title": " · classoss. · Demonstração ·  · COMUNICAÇÃO · Compor comunicado institucional · Enviar recado oficial com ação e audiência verificáveis · Título ou nome · Detalhes · Colégio Jardim · 2026",
+      "documentOverflow": false,
+      "overflow": [],
+      "errors": []
+    },
+    {
+      "id": "ESC-023",
+      "status": "rendered",
+      "ms": 163,
+      "textLength": 505,
+      "title": " · classoss. · Demonstração ·  · COMUNICAÇÃO · Comunicado recibos e providências · Acompanhar entrega e resolver falhas operacionais · Buscar neste espaço · Lia Martins · 2º ano A ·  · No",
+      "documentOverflow": false,
+      "overflow": [],
+      "errors": []
+    },
+    {
+      "id": "ESC-024",
+      "status": "rendered",
+      "ms": 162,
+      "textLength": 397,
+      "title": " · classoss. · Demonstração ·  · AGENDA · Calendário eventos e confirmações · Organizar compromissos da comunidade com privacidade · Buscar neste espaço · Lia Martins · 2º ano A ·  · Noah",
+      "documentOverflow": false,
+      "overflow": [],
+      "errors": []
+    },
+    {
+      "id": "ESC-025",
+      "status": "rendered",
+      "ms": 162,
+      "textLength": 417,
+      "title": " · classoss. · Demonstração ·  · CONFIANÇA · Moderação e denúncias de conteúdo · Tratar risco de exposição e convivência com evidência limitada · Buscar neste espaço · Lia Martins · 2º ano",
+      "documentOverflow": false,
+      "overflow": [],
+      "errors": []
+    },
+    {
+      "id": "ESC-026",
+      "status": "rendered",
+      "ms": 163,
+      "textLength": 435,
+      "title": " · classoss. · Demonstração ·  · ATENDIMENTO · Caixa institucional e encaminhamento de casos · Atender solicitações sem abrir todo o histórico privado · Buscar neste espaço · Lia Martins ·",
+      "documentOverflow": false,
+      "overflow": [],
+      "errors": []
+    },
+    {
+      "id": "ESC-027",
+      "status": "rendered",
+      "ms": 162,
+      "textLength": 423,
+      "title": " · classoss. · Demonstração ·  · ACOMPANHAMENTO · Painel pedagógico e de adoção · Encontrar barreiras de operação e apoiar a equipe · Buscar neste espaço · Lia Martins · 2º ano A ·  · Noa",
+      "documentOverflow": false,
+      "overflow": [],
+      "errors": []
+    },
+    {
+      "id": "ESC-028",
+      "status": "rendered",
+      "ms": 162,
+      "textLength": 285,
+      "title": " · classoss. · Demonstração ·  · PRESENÇA · Presença justificativas abonos e reabertura · Tratar exceções com competência e histórico · Título ou nome · Detalhes · Colégio Jardim · 2026 · ",
+      "documentOverflow": false,
+      "overflow": [],
+      "errors": []
+    },
+    {
+      "id": "ESC-029",
+      "status": "rendered",
+      "ms": 163,
+      "textLength": 426,
+      "title": " · classoss. · Demonstração ·  · AUDITORIA · Trilha institucional e revisão de acesso · Explicar mudanças relevantes e investigar ação autorizada · Buscar neste espaço · Lia Martins · 2º a",
+      "documentOverflow": false,
+      "overflow": [],
+      "errors": []
+    },
+    {
+      "id": "ESC-030",
+      "status": "rendered",
+      "ms": 162,
+      "textLength": 434,
+      "title": " · classoss. · Demonstração ·  · POLÍTICAS · Políticas de acesso comunicação conteúdo e dispositivos · Definir limites operacionais compreensíveis e versionados · Buscar neste espaço · Lia",
+      "documentOverflow": false,
+      "overflow": [],
+      "errors": []
+    },
+    {
+      "id": "ESC-031",
+      "status": "rendered",
+      "ms": 164,
+      "textLength": 435,
+      "title": " · classoss. · Demonstração ·  · DADOS E SOLICITAÇÕES · Exportações solicitações e pacotes de histórico · Entregar só dados autorizados com prazo e rastreabilidade · Buscar neste espaço · ",
+      "documentOverflow": false,
+      "overflow": [],
+      "errors": []
+    },
+    {
+      "id": "ESC-032",
+      "status": "rendered",
+      "ms": 162,
+      "textLength": 449,
+      "title": " · classoss. · Demonstração ·  · MÚLTIPLAS ESCOLAS · Painel multiescola e delegações da rede · Acompanhar unidades sem transformar rede em acesso universal · Buscar neste espaço · Lia Mart",
+      "documentOverflow": false,
+      "overflow": [],
+      "errors": []
+    },
+    {
+      "id": "FAM-001",
+      "status": "rendered",
+      "ms": 165,
+      "textLength": 855,
+      "title": " · classoss. · Demonstração ·  · QUE BOM TER VOCÊ POR AQUI · Olá, Ana! ☀️ · AM · LM · Lia · 2º ano A · Colégio Jardim · Profa. Marina ·  · PERTINHO, TODO DIA · Cada descoberta · conta. · ",
+      "documentOverflow": false,
+      "overflow": [],
+      "errors": []
+    },
+    {
+      "id": "FAM-002",
+      "status": "rendered",
+      "ms": 163,
+      "textLength": 240,
+      "title": " · classoss. · Demonstração ·  · Minhas crianças · Cada vínculo tem seus próprios acessos e cuidados. · LM · Lia Martins · 2º ano A · Colégio Jardim · Conectada ·  ·  · Conectar outra cr",
+      "documentOverflow": false,
+      "overflow": [],
+      "errors": []
+    },
+    {
+      "id": "FAM-003",
+      "status": "rendered",
+      "ms": 160,
+      "textLength": 456,
+      "title": " · classoss. · Demonstração ·  · LM · O caminho da Lia · Cada conquista tem seu tempo. · UMA DESCOBERTA DE HOJE · Cuidar também · é aprender. · Lia ajudou a turma a preparar a terra da nos",
+      "documentOverflow": false,
+      "overflow": [],
+      "errors": []
+    },
+    {
+      "id": "FAM-004",
+      "status": "rendered",
+      "ms": 164,
+      "textLength": 855,
+      "title": " · classoss. · Demonstração ·  · QUE BOM TER VOCÊ POR AQUI · Olá, Ana! ☀️ · AM · LM · Lia · 2º ano A · Colégio Jardim · Profa. Marina ·  · PERTINHO, TODO DIA · Cada descoberta · conta. · ",
+      "documentOverflow": false,
+      "overflow": [],
+      "errors": []
+    },
+    {
+      "id": "FAM-005",
+      "status": "rendered",
+      "ms": 163,
+      "textLength": 493,
+      "title": " · classoss. · Demonstração ·  · RECADO DA ESCOLA · Vamos ler · juntos? · CJ · Colégio Jardim · Para famílias do 2º ano A · Roda de leitura em família · Na sexta, às 16h, vamos compartilha",
+      "documentOverflow": false,
+      "overflow": [],
+      "errors": []
+    },
+    {
+      "id": "FAM-006",
+      "status": "rendered",
+      "ms": 163,
+      "textLength": 283,
+      "title": " · classoss. · Demonstração ·  · Conversas que aproximam · Um espaço tranquilo para falar com a escola. · MS · Profa. Marina · Sobre a Lia · 2º ano A · Uma descoberta para contar em casa \ud83c",
+      "documentOverflow": false,
+      "overflow": [],
+      "errors": []
+    },
+    {
+      "id": "FAM-007",
+      "status": "rendered",
+      "ms": 165,
+      "textLength": 354,
+      "title": " · classoss. · Demonstração ·  · MS · Profa. Marina · Sobre Lia · responde em horário escolar · Um recado pode esperar. O vínculo, não. · Olá, Ana! A Lia adorou a atividade da horta hoje. ",
+      "documentOverflow": false,
+      "overflow": [],
+      "errors": []
+    },
+    {
+      "id": "FAM-008",
+      "status": "rendered",
+      "ms": 166,
+      "textLength": 358,
+      "title": " · classoss. · Demonstração ·  · Nossa agenda · SEG · 19 · TER · 20 · QUA · 21 · QUI · 22 · SEX · 23 · SEXTA, 23 DE OUTUBRO · Uma história. · Muitas descobertas. · Encontro de leitura para",
+      "documentOverflow": false,
+      "overflow": [],
+      "errors": []
+    },
+    {
+      "id": "FAM-009",
+      "status": "rendered",
+      "ms": 169,
+      "textLength": 361,
+      "title": " · classoss. · Demonstração ·  · Roda de leitura · SEG · 19 · TER · 20 · QUA · 21 · QUI · 22 · SEX · 23 · SEXTA, 23 DE OUTUBRO · Uma história. · Muitas descobertas. · Encontro de leitura p",
+      "documentOverflow": false,
+      "overflow": [],
+      "errors": []
+    },
+    {
+      "id": "FAM-010",
+      "status": "rendered",
+      "ms": 164,
+      "textLength": 455,
+      "title": " · classoss. · Demonstração ·  · Atividades e histórias · Mais do que entregas: o que a Lia está descobrindo. · Para explorar · O caminho de uma sementinha · Observe uma planta perto de vo",
+      "documentOverflow": false,
+      "overflow": [],
+      "errors": []
+    },
+    {
+      "id": "FAM-011",
+      "status": "rendered",
+      "ms": 165,
+      "textLength": 455,
+      "title": " · classoss. · Demonstração ·  · Atividades e histórias · Mais do que entregas: o que a Lia está descobrindo. · Para explorar · O caminho de uma sementinha · Observe uma planta perto de vo",
+      "documentOverflow": false,
+      "overflow": [],
+      "errors": []
+    },
+    {
+      "id": "FAM-012",
+      "status": "rendered",
+      "ms": 162,
+      "textLength": 456,
+      "title": " · classoss. · Demonstração ·  · Um álbum de descobertas · Mais do que entregas: o que a Lia está descobrindo. · Para explorar · O caminho de uma sementinha · Observe uma planta perto de v",
+      "documentOverflow": false,
+      "overflow": [],
+      "errors": []
+    },
+    {
+      "id": "FAM-013",
+      "status": "rendered",
+      "ms": 164,
+      "textLength": 455,
+      "title": " · classoss. · Demonstração ·  · Atividades e histórias · Mais do que entregas: o que a Lia está descobrindo. · Para explorar · O caminho de uma sementinha · Observe uma planta perto de vo",
+      "documentOverflow": false,
+      "overflow": [],
+      "errors": []
+    },
+    {
+      "id": "FAM-014",
+      "status": "rendered",
+      "ms": 162,
+      "textLength": 456,
+      "title": " · classoss. · Demonstração ·  · LM · O caminho da Lia · Cada conquista tem seu tempo. · UMA DESCOBERTA DE HOJE · Cuidar também · é aprender. · Lia ajudou a turma a preparar a terra da nos",
+      "documentOverflow": false,
+      "overflow": [],
+      "errors": []
+    },
+    {
+      "id": "FAM-015",
+      "status": "rendered",
+      "ms": 166,
+      "textLength": 317,
+      "title": " · classoss. · Demonstração ·  · Memórias de · um caminho bonito. · As descobertas da Lia, reunidas com cuidado. · 🌱 · 🌿 · 🌼 · 🌱 · OUTUBRO · 2026 · O dia em que plantamos juntos · Uma ",
+      "documentOverflow": false,
+      "overflow": [],
+      "errors": []
+    },
+    {
+      "id": "FAM-016",
+      "status": "rendered",
+      "ms": 167,
+      "textLength": 397,
+      "title": " · classoss. · Demonstração ·  · Do seu jeito · AM · Ana Martins · a•••@example.com · Notificações · Ativadas neste exemplo ·  · Privacidade e meus dados · Pessoas, permissões e solicitaç",
+      "documentOverflow": false,
+      "overflow": [],
+      "errors": []
+    },
+    {
+      "id": "FAM-017",
+      "status": "rendered",
+      "ms": 166,
+      "textLength": 397,
+      "title": " · classoss. · Demonstração ·  · Do seu jeito · AM · Ana Martins · a•••@example.com · Notificações · Ativadas neste exemplo ·  · Privacidade e meus dados · Pessoas, permissões e solicitaç",
+      "documentOverflow": false,
+      "overflow": [],
+      "errors": []
+    },
+    {
+      "id": "FAM-018",
+      "status": "rendered",
+      "ms": 162,
+      "textLength": 397,
+      "title": " · classoss. · Demonstração ·  · Do seu jeito · AM · Ana Martins · a•••@example.com · Notificações · Ativadas neste exemplo ·  · Privacidade e meus dados · Pessoas, permissões e solicitaç",
+      "documentOverflow": false,
+      "overflow": [],
+      "errors": []
+    },
+    {
+      "id": "FAM-019",
+      "status": "rendered",
+      "ms": 164,
+      "textLength": 397,
+      "title": " · classoss. · Demonstração ·  · Do seu jeito · AM · Ana Martins · a•••@example.com · Notificações · Ativadas neste exemplo ·  · Privacidade e meus dados · Pessoas, permissões e solicitaç",
+      "documentOverflow": false,
+      "overflow": [],
+      "errors": []
+    },
+    {
+      "id": "FAM-020",
+      "status": "rendered",
+      "ms": 161,
+      "textLength": 474,
+      "title": " · classoss. · Demonstração ·  · COMBINADOS EM FAMÍLIA · Pequenos rituais. · Bons encontros. · Escolham juntos o que faz sentido para hoje. Sem perder sequências ou recompensas por fazer u",
+      "documentOverflow": false,
+      "overflow": [],
+      "errors": []
+    },
+    {
+      "id": "FAM-021",
+      "status": "rendered",
+      "ms": 164,
+      "textLength": 288,
+      "title": " · classoss. · Demonstração ·  · Vamos avisar · a escola. · LM · Lia · 2º ano A · Ausência ou atraso de exemplo · O que a escola precisa saber? · Compartilhe só o necessário. Documentos de",
+      "documentOverflow": false,
+      "overflow": [],
+      "errors": []
+    },
+    {
+      "id": "FAM-022",
+      "status": "rendered",
+      "ms": 163,
+      "textLength": 422,
+      "title": " · classoss. · Demonstração ·  · AUTORIZAÇÃO ESPECÍFICA · Uma decisão · com clareza. · Visita ao jardim da escola · Atividade acompanhada da turma no espaço interno da escola. Exemplo de s",
+      "documentOverflow": false,
+      "overflow": [],
+      "errors": []
+    },
+    {
+      "id": "FAM-023",
+      "status": "rendered",
+      "ms": 163,
+      "textLength": 351,
+      "title": " · classoss. · Demonstração ·  · Documentos · para acompanhar. · Materiais ilustrativos compartilhados com sua família. ·  · Combinados do 2º ano A · Texto de exemplo · acesso da família ",
+      "documentOverflow": false,
+      "overflow": [],
+      "errors": []
+    },
+    {
+      "id": "FAM-024",
+      "status": "rendered",
+      "ms": 162,
+      "textLength": 279,
+      "title": " · classoss. · Demonstração ·  · Estamos por perto. · Encontre um caminho simples para tirar suas dúvidas. · Como conecto outro filho? ·  · Quem vê as atividades? ·  · Posso fazer uma pa",
+      "documentOverflow": false,
+      "overflow": [],
+      "errors": []
+    },
+    {
+      "id": "JOG-001",
+      "status": "rendered",
+      "ms": 162,
+      "textLength": 685,
+      "title": " · classoss. · Demonstração ·  · MEU MUNDO CLASSOSS · Uma brincadeira, muitas descobertas. · Três jeitos de observar, experimentar e cuidar. Tudo no seu ritmo. · Vamos brincar? · Pode tent",
+      "documentOverflow": false,
+      "overflow": [],
+      "errors": []
+    },
+    {
+      "id": "JOG-002",
+      "status": "rendered",
+      "ms": 151,
+      "textLength": 464,
+      "title": " · classoss. · Demonstração ·  · ← Voltar ao Ossi · PRÁTICA LOCAL · SEM PRESSA · 🌿 · Vamos no seu ritmo 🌱 · PEQUENAS DESCOBERTAS · Pontes de Padrões · Observe o que se repete e escolha u",
+      "documentOverflow": false,
+      "overflow": [],
+      "errors": []
+    },
+    {
+      "id": "JOG-003",
+      "status": "rendered",
+      "ms": 169,
+      "textLength": 464,
+      "title": " · classoss. · Demonstração ·  · ← Voltar ao Ossi · PRÁTICA LOCAL · SEM PRESSA · 🌿 · Vamos no seu ritmo 🌱 · PEQUENAS DESCOBERTAS · Pontes de Padrões · Observe o que se repete e escolha u",
+      "documentOverflow": false,
+      "overflow": [],
+      "errors": []
+    },
+    {
+      "id": "JOG-004",
+      "status": "rendered",
+      "ms": 164,
+      "textLength": 464,
+      "title": " · classoss. · Demonstração ·  · ← Voltar ao Ossi · PRÁTICA LOCAL · SEM PRESSA · 🌿 · Vamos no seu ritmo 🌱 · PEQUENAS DESCOBERTAS · Pontes de Padrões · Observe o que se repete e escolha u",
+      "documentOverflow": false,
+      "overflow": [],
+      "errors": []
+    },
+    {
+      "id": "JOG-005",
+      "status": "rendered",
+      "ms": 147,
+      "textLength": 505,
+      "title": " · classoss. · Demonstração ·  · ← Voltar ao Ossi · PRÁTICA LOCAL · SEM PRESSA · 🎒 · Vamos no seu ritmo 🌱 · HISTÓRIAS PARA CONTAR · Mochila de Histórias · Escolha os cartões na ordem dos",
+      "documentOverflow": false,
+      "overflow": [],
+      "errors": []
+    },
+    {
+      "id": "JOG-006",
+      "status": "rendered",
+      "ms": 148,
+      "textLength": 505,
+      "title": " · classoss. · Demonstração ·  · ← Voltar ao Ossi · PRÁTICA LOCAL · SEM PRESSA · 🎒 · Vamos no seu ritmo 🌱 · HISTÓRIAS PARA CONTAR · Mochila de Histórias · Escolha os cartões na ordem dos",
+      "documentOverflow": false,
+      "overflow": [],
+      "errors": []
+    },
+    {
+      "id": "JOG-007",
+      "status": "rendered",
+      "ms": 164,
+      "textLength": 505,
+      "title": " · classoss. · Demonstração ·  · ← Voltar ao Ossi · PRÁTICA LOCAL · SEM PRESSA · 🎒 · Vamos no seu ritmo 🌱 · HISTÓRIAS PARA CONTAR · Mochila de Histórias · Escolha os cartões na ordem dos",
+      "documentOverflow": false,
+      "overflow": [],
+      "errors": []
+    },
+    {
+      "id": "JOG-008",
+      "status": "rendered",
+      "ms": 164,
+      "textLength": 477,
+      "title": " · classoss. · Demonstração ·  · ← Voltar ao Ossi · PRÁTICA LOCAL · SEM PRESSA · 🌱 · Vamos no seu ritmo 🌱 · CUIDAR É CONSTRUIR JUNTO · Trilha do Cuidado · Descubra os pedidos do cantinho",
+      "documentOverflow": false,
+      "overflow": [],
+      "errors": []
+    },
+    {
+      "id": "JOG-009",
+      "status": "rendered",
+      "ms": 162,
+      "textLength": 477,
+      "title": " · classoss. · Demonstração ·  · ← Voltar ao Ossi · PRÁTICA LOCAL · SEM PRESSA · 🌱 · Vamos no seu ritmo 🌱 · CUIDAR É CONSTRUIR JUNTO · Trilha do Cuidado · Descubra os pedidos do cantinho",
+      "documentOverflow": false,
+      "overflow": [],
+      "errors": []
+    },
+    {
+      "id": "JOG-010",
+      "status": "rendered",
+      "ms": 147,
+      "textLength": 477,
+      "title": " · classoss. · Demonstração ·  · ← Voltar ao Ossi · PRÁTICA LOCAL · SEM PRESSA · 🌱 · Vamos no seu ritmo 🌱 · CUIDAR É CONSTRUIR JUNTO · Trilha do Cuidado · Descubra os pedidos do cantinho",
+      "documentOverflow": false,
+      "overflow": [],
+      "errors": []
+    },
+    {
+      "id": "PAG-001",
+      "status": "rendered",
+      "ms": 164,
+      "textLength": 864,
+      "title": " · classoss. · Demonstração ·  · LICENÇA INSTITUCIONAL · Resumo da licença Classoss da escola · Acesso com transparência, sempre sob controle de um adulto. · ACESSO DA SUA COMUNIDADE · Con",
+      "documentOverflow": false,
+      "overflow": [],
+      "errors": []
+    },
+    {
+      "id": "PAG-002",
+      "status": "rendered",
+      "ms": 163,
+      "textLength": 864,
+      "title": " · classoss. · Demonstração ·  · LICENÇA INSTITUCIONAL · Comparar escopo e solicitar proposta · Acesso com transparência, sempre sob controle de um adulto. · ACESSO DA SUA COMUNIDADE · Con",
+      "documentOverflow": false,
+      "overflow": [],
+      "errors": []
+    },
+    {
+      "id": "PAG-003",
+      "status": "rendered",
+      "ms": 162,
+      "textLength": 864,
+      "title": " · classoss. · Demonstração ·  · LICENÇA INSTITUCIONAL · Dados da contratante e cobrança · Acesso com transparência, sempre sob controle de um adulto. · ACESSO DA SUA COMUNIDADE · Conexão ",
+      "documentOverflow": false,
+      "overflow": [],
+      "errors": []
+    },
+    {
+      "id": "PAG-004",
+      "status": "rendered",
+      "ms": 163,
+      "textLength": 792,
+      "title": " · classoss. · Demonstração ·  · CHECKOUT INSTITUCIONAL · Revisar contratação e forma de pagamento · Acesso com transparência, sempre sob controle de um adulto. · ACESSO DA SUA COMUNIDADE ",
+      "documentOverflow": false,
+      "overflow": [],
+      "errors": []
+    },
+    {
+      "id": "PAG-005",
+      "status": "rendered",
+      "ms": 162,
+      "textLength": 792,
+      "title": " · classoss. · Demonstração ·  · CHECKOUT INSTITUCIONAL · Aguardar Pix boleto ou confirmação · Acesso com transparência, sempre sob controle de um adulto. · ACESSO DA SUA COMUNIDADE · Cone",
+      "documentOverflow": false,
+      "overflow": [],
+      "errors": []
+    },
+    {
+      "id": "PAG-006",
+      "status": "rendered",
+      "ms": 163,
+      "textLength": 729,
+      "title": " · classoss. · Demonstração ·  · DOCUMENTOS FINANCEIROS · Histórico faturas e comprovantes · Acesso com transparência, sempre sob controle de um adulto. · ACESSO DA SUA COMUNIDADE · Conexã",
+      "documentOverflow": false,
+      "overflow": [],
+      "errors": []
+    },
+    {
+      "id": "PAG-007",
+      "status": "rendered",
+      "ms": 163,
+      "textLength": 864,
+      "title": " · classoss. · Demonstração ·  · LICENÇA INSTITUCIONAL · Gerenciar renovação e encerramento B2B · Acesso com transparência, sempre sob controle de um adulto. · ACESSO DA SUA COMUNIDADE · C",
+      "documentOverflow": false,
+      "overflow": [],
+      "errors": []
+    },
+    {
+      "id": "PAG-008",
+      "status": "rendered",
+      "ms": 164,
+      "textLength": 825,
+      "title": " · classoss. · Demonstração ·  · PREMIUM FAMILIAR OPCIONAL · Apresentar extras familiares · Acesso com transparência, sempre sob controle de um adulto. · ACESSO DA SUA COMUNIDADE · Conexão",
+      "documentOverflow": false,
+      "overflow": [],
+      "errors": []
+    },
+    {
+      "id": "PAG-009",
+      "status": "rendered",
+      "ms": 164,
+      "textLength": 825,
+      "title": " · classoss. · Demonstração ·  · PREMIUM FAMILIAR OPCIONAL · Compra digital e confirmação · Acesso com transparência, sempre sob controle de um adulto. · ACESSO DA SUA COMUNIDADE · Conexão",
+      "documentOverflow": false,
+      "overflow": [],
+      "errors": []
+    },
+    {
+      "id": "PAG-010",
+      "status": "rendered",
+      "ms": 163,
+      "textLength": 825,
+      "title": " · classoss. · Demonstração ·  · PREMIUM FAMILIAR OPCIONAL · Restaurar compras · Acesso com transparência, sempre sob controle de um adulto. · ACESSO DA SUA COMUNIDADE · Conexão que · a es",
+      "documentOverflow": false,
+      "overflow": [],
+      "errors": []
+    },
+    {
+      "id": "PAG-011",
+      "status": "rendered",
+      "ms": 164,
+      "textLength": 825,
+      "title": " · classoss. · Demonstração ·  · PREMIUM FAMILIAR OPCIONAL · Minha assinatura familiar · Acesso com transparência, sempre sob controle de um adulto. · ACESSO DA SUA COMUNIDADE · Conexão qu",
+      "documentOverflow": false,
+      "overflow": [],
+      "errors": []
+    },
+    {
+      "id": "PAG-012",
+      "status": "rendered",
+      "ms": 164,
+      "textLength": 732,
+      "title": " · classoss. · Demonstração ·  · RECUPERAÇÃO DE COBRANÇA · Pagamento com problema ou carência · Acesso com transparência, sempre sob controle de um adulto. · ACESSO DA SUA COMUNIDADE · Con",
+      "documentOverflow": false,
+      "overflow": [],
+      "errors": []
+    },
+    {
+      "id": "PAG-013",
+      "status": "rendered",
+      "ms": 164,
+      "textLength": 745,
+      "title": " · classoss. · Demonstração ·  · CANCELAMENTO E REEMBOLSO · Cancelar acompanhar estorno e efeito no acesso · Acesso com transparência, sempre sob controle de um adulto. · ACESSO DA SUA COM",
+      "documentOverflow": false,
+      "overflow": [],
+      "errors": []
+    },
+    {
+      "id": "PAG-014",
+      "status": "rendered",
+      "ms": 164,
+      "textLength": 726,
+      "title": " · classoss. · Demonstração ·  · CONCILIAÇÃO · Conciliação eventos e direitos de acesso · Acesso com transparência, sempre sob controle de um adulto. · ACESSO DA SUA COMUNIDADE · Conexão q",
+      "documentOverflow": false,
+      "overflow": [],
+      "errors": []
+    },
+    {
+      "id": "PRO-001",
+      "status": "rendered",
+      "ms": 164,
+      "textLength": 535,
+      "title": " · classoss. · Demonstração ·  · COLÉGIO JARDIM · Bom dia, Marina ☀️ · MS · PEQUENOS GESTOS. GRANDES VÍNCULOS. · Seu cuidado · faz diferença. · A turma está pronta para mais um dia de desc",
+      "documentOverflow": false,
+      "overflow": [],
+      "errors": []
+    },
+    {
+      "id": "PRO-002",
+      "status": "rendered",
+      "ms": 163,
+      "textLength": 535,
+      "title": " · classoss. · Demonstração ·  · COLÉGIO JARDIM · Bom dia, Marina ☀️ · MS · PEQUENOS GESTOS. GRANDES VÍNCULOS. · Seu cuidado · faz diferença. · A turma está pronta para mais um dia de desc",
+      "documentOverflow": false,
+      "overflow": [],
+      "errors": []
+    },
+    {
+      "id": "PRO-003",
+      "status": "rendered",
+      "ms": 165,
+      "textLength": 378,
+      "title": " · classoss. · Demonstração ·  · 2º ANO A · MANHÃ · Uma turma de descobertas · Perto de cada criança, no ritmo de cada uma. · Presente · Ausente · Atrasou · Saiu mais cedo · LM · Lia Marti",
+      "documentOverflow": false,
+      "overflow": [],
+      "errors": []
+    },
+    {
+      "id": "PRO-004",
+      "status": "rendered",
+      "ms": 163,
+      "textLength": 378,
+      "title": " · classoss. · Demonstração ·  · 2º ANO A · MANHÃ · Uma turma de descobertas · Perto de cada criança, no ritmo de cada uma. · Presente · Ausente · Atrasou · Saiu mais cedo · LM · Lia Marti",
+      "documentOverflow": false,
+      "overflow": [],
+      "errors": []
+    },
+    {
+      "id": "PRO-005",
+      "status": "rendered",
+      "ms": 163,
+      "textLength": 316,
+      "title": " · classoss. · Demonstração ·  · LM · Lia Martins · 2º ano A · Uma criança. Muitas possibilidades. · Acompanhe produções, presença e combinados com cuidado individual. · Presente · Reconhe",
+      "documentOverflow": false,
+      "overflow": [],
+      "errors": []
+    },
+    {
+      "id": "PRO-006",
+      "status": "rendered",
+      "ms": 164,
+      "textLength": 414,
+      "title": " · classoss. · Demonstração ·  · 2º ANO A · MANHÃ · Quem está com a gente? · Toque para alternar a presença. Cada status também aparece por escrito. · Presente · Ausente · Atrasou · Saiu m",
+      "documentOverflow": false,
+      "overflow": [],
+      "errors": []
+    },
+    {
+      "id": "PRO-007",
+      "status": "rendered",
+      "ms": 162,
+      "textLength": 451,
+      "title": " · classoss. · Demonstração ·  · PRESENÇA · Histórico e correção de presença · Consultar e corrigir registro com justificativa · Buscar neste espaço · Lia Martins · 2º ano A ·  · Noah Lim",
+      "documentOverflow": false,
+      "overflow": [],
+      "errors": []
+    },
+    {
+      "id": "PRO-008",
+      "status": "rendered",
+      "ms": 163,
+      "textLength": 378,
+      "title": " · classoss. · Demonstração ·  · 2º ANO A · MANHÃ · Uma turma de descobertas · Perto de cada criança, no ritmo de cada uma. · Presente · Ausente · Atrasou · Saiu mais cedo · LM · Lia Marti",
+      "documentOverflow": false,
+      "overflow": [],
+      "errors": []
+    },
+    {
+      "id": "PRO-009",
+      "status": "rendered",
+      "ms": 164,
+      "textLength": 469,
+      "title": " · classoss. · Demonstração ·  · ROTINA INFANTIL · Detalhe e correção de registro · Consultar o que foi registrado e retificar com clareza · Buscar neste espaço · Lia Martins · 2º ano A · ",
+      "documentOverflow": false,
+      "overflow": [],
+      "errors": []
+    },
+    {
+      "id": "PRO-010",
+      "status": "rendered",
+      "ms": 163,
+      "textLength": 363,
+      "title": " · classoss. · Demonstração ·  · REGISTRO INDIVIDUAL · Um gesto que · merece ser visto. · Reconheça uma atitude de Lia, sem comparar com colegas. · Colaboração · Curiosidade · Dedicação · ",
+      "documentOverflow": false,
+      "overflow": [],
+      "errors": []
+    },
+    {
+      "id": "PRO-011",
+      "status": "rendered",
+      "ms": 162,
+      "textLength": 523,
+      "title": " · classoss. · Demonstração ·  · PORTFÓLIO · Portfólio da criança · Encontrar evidências de desenvolvimento por período · Buscar neste espaço · Lia Martins · 2º ano A ·  · Noah Lima · 2º ",
+      "documentOverflow": false,
+      "overflow": [],
+      "errors": []
+    },
+    {
+      "id": "PRO-012",
+      "status": "rendered",
+      "ms": 164,
+      "textLength": 388,
+      "title": " · classoss. · Demonstração ·  · PORTFÓLIO · Criar evidência de portfólio · Documentar vivência com autoria e audiência controladas · Título ou nome · Detalhes · Colégio Jardim · 2026 · Sa",
+      "documentOverflow": false,
+      "overflow": [],
+      "errors": []
+    },
+    {
+      "id": "PRO-013",
+      "status": "rendered",
+      "ms": 167,
+      "textLength": 241,
+      "title": " · classoss. · Demonstração ·  · Olhares para acolher · Reveja o trabalho antes de compartilhar com a família. · Tudo cuidado por aqui · Quando uma criança enviar seu trabalho, ele aparece",
+      "documentOverflow": false,
+      "overflow": [],
+      "errors": []
+    },
+    {
+      "id": "PRO-014",
+      "status": "rendered",
+      "ms": 168,
+      "textLength": 241,
+      "title": " · classoss. · Demonstração ·  · Olhares para acolher · Reveja o trabalho antes de compartilhar com a família. · Tudo cuidado por aqui · Quando uma criança enviar seu trabalho, ele aparece",
+      "documentOverflow": false,
+      "overflow": [],
+      "errors": []
+    },
+    {
+      "id": "PRO-015",
+      "status": "rendered",
+      "ms": 166,
+      "textLength": 446,
+      "title": " · classoss. · Demonstração ·  · Convites para descobrir · Propostas claras e espaço para a criança criar. ·  · Criar atividade · Em andamento · O caminho de uma sementinha · Observe uma ",
+      "documentOverflow": false,
+      "overflow": [],
+      "errors": []
+    },
+    {
+      "id": "PRO-016",
+      "status": "rendered",
+      "ms": 166,
+      "textLength": 235,
+      "title": " · classoss. · Demonstração ·  · Uma nova descoberta · Nome da atividade · Convite para a turma · 2º ANO A · Formato: desenho ou foto · Data: sexta, 18h · Entrega privada para revisão. · R",
+      "documentOverflow": false,
+      "overflow": [],
+      "errors": []
+    },
+    {
+      "id": "PRO-017",
+      "status": "rendered",
+      "ms": 166,
+      "textLength": 446,
+      "title": " · classoss. · Demonstração ·  · Convites para descobrir · Propostas claras e espaço para a criança criar. ·  · Criar atividade · Em andamento · O caminho de uma sementinha · Observe uma ",
+      "documentOverflow": false,
+      "overflow": [],
+      "errors": []
+    },
+    {
+      "id": "PRO-018",
+      "status": "rendered",
+      "ms": 163,
+      "textLength": 503,
+      "title": " · classoss. · Demonstração ·  · Mural da nossa turma · COMUNIDADE PRIVADA · 2º ANO A · Título do recado · Conte para as famílias · Revisar e compartilhar · No mural · Na turma · Nossa hor",
+      "documentOverflow": false,
+      "overflow": [],
+      "errors": []
+    },
+    {
+      "id": "PRO-019",
+      "status": "rendered",
+      "ms": 164,
+      "textLength": 505,
+      "title": " · classoss. · Demonstração ·  · Aproximar com palavras · COMUNIDADE PRIVADA · 2º ANO A · Título do recado · Conte para as famílias · Revisar e compartilhar · No mural · Na turma · Nossa h",
+      "documentOverflow": false,
+      "overflow": [],
+      "errors": []
+    },
+    {
+      "id": "PRO-020",
+      "status": "rendered",
+      "ms": 162,
+      "textLength": 506,
+      "title": " · classoss. · Demonstração ·  · COMUNIDADE · Detalhe de publicação e comentários · Acompanhar interação e tratar conteúdo inadequado · Buscar neste espaço · Lia Martins · 2º ano A ·  · N",
+      "documentOverflow": false,
+      "overflow": [],
+      "errors": []
+    },
+    {
+      "id": "PRO-021",
+      "status": "rendered",
+      "ms": 163,
+      "textLength": 307,
+      "title": " · classoss. · Demonstração ·  · Uma conversa sobre Lia · AM · Ana Martins · Responsável autorizada · exemplo · Olá, Ana! A Lia adorou a atividade da horta hoje. Ela tem uma descoberta par",
+      "documentOverflow": false,
+      "overflow": [],
+      "errors": []
+    },
+    {
+      "id": "PRO-022",
+      "status": "rendered",
+      "ms": 172,
+      "textLength": 307,
+      "title": " · classoss. · Demonstração ·  · Uma conversa sobre Lia · AM · Ana Martins · Responsável autorizada · exemplo · Olá, Ana! A Lia adorou a atividade da horta hoje. Ela tem uma descoberta par",
+      "documentOverflow": false,
+      "overflow": [],
+      "errors": []
+    },
+    {
+      "id": "PRO-023",
+      "status": "rendered",
+      "ms": 162,
+      "textLength": 505,
+      "title": " · classoss. · Demonstração ·  · Aproximar com palavras · COMUNIDADE PRIVADA · 2º ANO A · Título do recado · Conte para as famílias · Revisar e compartilhar · No mural · Na turma · Nossa h",
+      "documentOverflow": false,
+      "overflow": [],
+      "errors": []
+    },
+    {
+      "id": "PRO-024",
+      "status": "rendered",
+      "ms": 164,
+      "textLength": 465,
+      "title": " · classoss. · Demonstração ·  · AVISOS · Detalhe do aviso e respostas · Acompanhar o pedido sem confundir leitura com concordância · Buscar neste espaço · Lia Martins · 2º ano A ·  · Noa",
+      "documentOverflow": false,
+      "overflow": [],
+      "errors": []
+    },
+    {
+      "id": "PRO-025",
+      "status": "rendered",
+      "ms": 162,
+      "textLength": 505,
+      "title": " · classoss. · Demonstração ·  · Aproximar com palavras · COMUNIDADE PRIVADA · 2º ANO A · Título do recado · Conte para as famílias · Revisar e compartilhar · No mural · Na turma · Nossa h",
+      "documentOverflow": false,
+      "overflow": [],
+      "errors": []
+    },
+    {
+      "id": "PRO-026",
+      "status": "rendered",
+      "ms": 162,
+      "textLength": 408,
+      "title": " · classoss. · Demonstração ·  · AGENDA · Agenda da turma · Planejar compromissos e consultar eventos autorizados · Buscar neste espaço · Lia Martins · 2º ano A ·  · Noah Lima · 2º ano A ",
+      "documentOverflow": false,
+      "overflow": [],
+      "errors": []
+    },
+    {
+      "id": "PRO-027",
+      "status": "rendered",
+      "ms": 163,
+      "textLength": 452,
+      "title": " · classoss. · Demonstração ·  · PLANEJAMENTO · Planejamento semanal e de aula · Organizar intenção pedagógica e materiais com autoria docente · Buscar neste espaço · Lia Martins · 2º ano ",
+      "documentOverflow": false,
+      "overflow": [],
+      "errors": []
+    },
+    {
+      "id": "PRO-028",
+      "status": "rendered",
+      "ms": 163,
+      "textLength": 413,
+      "title": " · classoss. · Demonstração ·  · RELATÓRIO · Relatório pedagógico individual · Compor narrativa contextual com evidências selecionadas · Buscar neste espaço · Lia Martins · 2º ano A ·  · ",
+      "documentOverflow": false,
+      "overflow": [],
+      "errors": []
+    },
+    {
+      "id": "PRO-029",
+      "status": "rendered",
+      "ms": 163,
+      "textLength": 444,
+      "title": " · classoss. · Demonstração ·  · PREFERÊNCIAS · Horário de atendimento e preferências da turma · Proteger rotina de trabalho e ajustar operação dentro da política · Buscar neste espaço · L",
+      "documentOverflow": false,
+      "overflow": [],
+      "errors": []
+    },
+    {
+      "id": "PRO-030",
+      "status": "rendered",
+      "ms": 162,
+      "textLength": 406,
+      "title": " · classoss. · Demonstração ·  · SALA · Projeção e ferramentas de sala · Conduzir dinâmica sem expor registros pessoais · Buscar neste espaço · Lia Martins · 2º ano A ·  · Noah Lima · 2º ",
+      "documentOverflow": false,
+      "overflow": [],
+      "errors": []
+    },
+    {
+      "id": "PRO-031",
+      "status": "rendered",
+      "ms": 162,
+      "textLength": 447,
+      "title": " · classoss. · Demonstração ·  · CONTINUIDADE · Pendências de sincronização e anexos · Resolver trabalho salvo localmente sem duplicar nem perder contexto · Buscar neste espaço · Lia Marti",
+      "documentOverflow": false,
+      "overflow": [],
+      "errors": []
+    },
+    {
+      "id": "SEG-001",
+      "status": "rendered",
+      "ms": 162,
+      "textLength": 518,
+      "title": " · classoss. · Demonstração ·  · PRIVACIDADE · Central de dados e privacidade · Você escolhe como acompanhar os seus dados e os acessos da sua família. ·  · Clareza, cuidado e controle. ·",
+      "documentOverflow": false,
+      "overflow": [],
+      "errors": []
+    },
+    {
+      "id": "SEG-002",
+      "status": "rendered",
+      "ms": 163,
+      "textLength": 592,
+      "title": " · classoss. · Demonstração ·  · PRIVACIDADE · Decisão por finalidade · Você escolhe como acompanhar os seus dados e os acessos da sua família. ·  · Clareza, cuidado e controle. · Este pr",
+      "documentOverflow": false,
+      "overflow": [],
+      "errors": []
+    },
+    {
+      "id": "SEG-003",
+      "status": "rendered",
+      "ms": 163,
+      "textLength": 646,
+      "title": " · classoss. · Demonstração ·  · DIREITOS · Solicitar acesso correção ou eliminação · Você escolhe como acompanhar os seus dados e os acessos da sua família. ·  · Clareza, cuidado e contr",
+      "documentOverflow": false,
+      "overflow": [],
+      "errors": []
+    },
+    {
+      "id": "SEG-004",
+      "status": "rendered",
+      "ms": 162,
+      "textLength": 646,
+      "title": " · classoss. · Demonstração ·  · DIREITOS · Acompanhar solicitação e resposta · Você escolhe como acompanhar os seus dados e os acessos da sua família. ·  · Clareza, cuidado e controle. ·",
+      "documentOverflow": false,
+      "overflow": [],
+      "errors": []
+    },
+    {
+      "id": "SEG-005",
+      "status": "rendered",
+      "ms": 163,
+      "textLength": 621,
+      "title": " · classoss. · Demonstração ·  · DISPOSITIVOS · Dispositivos e sessões ativas · Você escolhe como acompanhar os seus dados e os acessos da sua família. ·  · Clareza, cuidado e controle. ·",
+      "documentOverflow": false,
+      "overflow": [],
+      "errors": []
+    },
+    {
+      "id": "SEG-006",
+      "status": "rendered",
+      "ms": 164,
+      "textLength": 628,
+      "title": " · classoss. · Demonstração ·  · DISPOSITIVOS · Dispositivo perdido ou conta comprometida · Você escolhe como acompanhar os seus dados e os acessos da sua família. ·  · Clareza, cuidado e",
+      "documentOverflow": false,
+      "overflow": [],
+      "errors": []
+    },
+    {
+      "id": "SEG-007",
+      "status": "rendered",
+      "ms": 164,
+      "textLength": 564,
+      "title": " · classoss. · Demonstração ·  · VÍNCULOS · Meu vínculo e permissões do dependente · Você escolhe como acompanhar os seus dados e os acessos da sua família. ·  · Clareza, cuidado e contro",
+      "documentOverflow": false,
+      "overflow": [],
+      "errors": []
+    },
+    {
+      "id": "SEG-008",
+      "status": "rendered",
+      "ms": 162,
+      "textLength": 561,
+      "title": " · classoss. · Demonstração ·  · PROTEÇÃO DE VÍNCULO · Contestar vínculo ou informar restrição · Você escolhe como acompanhar os seus dados e os acessos da sua família. ·  · Clareza, cuid",
+      "documentOverflow": false,
+      "overflow": [],
+      "errors": []
+    },
+    {
+      "id": "SEG-009",
+      "status": "rendered",
+      "ms": 163,
+      "textLength": 580,
+      "title": " · classoss. · Demonstração ·  · PROTEÇÃO INFANTIL · Denunciar bloquear e acompanhar proteção · Você escolhe como acompanhar os seus dados e os acessos da sua família. ·  · Clareza, cuida",
+      "documentOverflow": false,
+      "overflow": [],
+      "errors": []
+    },
+    {
+      "id": "SEG-010",
+      "status": "rendered",
+      "ms": 161,
+      "textLength": 663,
+      "title": " · classoss. · Demonstração ·  · DIREITOS · Prévia e retirada de exportação · Você escolhe como acompanhar os seus dados e os acessos da sua família. ·  · Clareza, cuidado e controle. · E",
+      "documentOverflow": false,
+      "overflow": [],
+      "errors": []
+    },
+    {
+      "id": "SEG-011",
+      "status": "rendered",
+      "ms": 160,
+      "textLength": 573,
+      "title": " · classoss. · Demonstração ·  · AUTORIZAÇÃO · Acesso indisponível ou vínculo encerrado · Você escolhe como acompanhar os seus dados e os acessos da sua família. ·  · Clareza, cuidado e c",
+      "documentOverflow": false,
+      "overflow": [],
+      "errors": []
+    },
+    {
+      "id": "SEG-012",
+      "status": "rendered",
+      "ms": 167,
+      "textLength": 557,
+      "title": " · classoss. · Demonstração ·  · SUPERVISÃO · Configuração de experiência infantil · Você escolhe como acompanhar os seus dados e os acessos da sua família. ·  · Clareza, cuidado e contro",
+      "documentOverflow": false,
+      "overflow": [],
+      "errors": []
+    },
+    {
+      "id": "SEG-013",
+      "status": "rendered",
+      "ms": 162,
+      "textLength": 869,
+      "title": " · classoss. · Demonstração ·  · TRANSPARÊNCIA · Aviso de privacidade em camadas · Você escolhe como acompanhar os seus dados e os acessos da sua família. ·  · Clareza, cuidado e controle",
+      "documentOverflow": false,
+      "overflow": [],
+      "errors": []
+    },
+    {
+      "id": "SEG-014",
+      "status": "rendered",
+      "ms": 163,
+      "textLength": 577,
+      "title": " · classoss. · Demonstração ·  · GOVERNANÇA DE VÍNCULOS · Revisão periódica de permissões · Você escolhe como acompanhar os seus dados e os acessos da sua família. ·  · Clareza, cuidado e",
+      "documentOverflow": false,
+      "overflow": [],
+      "errors": []
+    },
+    {
+      "id": "SEG-015",
+      "status": "rendered",
+      "ms": 163,
+      "textLength": 576,
+      "title": " · classoss. · Demonstração ·  · DADOS PROTEGIDOS · Exibição reduzida e revelação contextual · Você escolhe como acompanhar os seus dados e os acessos da sua família. ·  · Clareza, cuidad",
+      "documentOverflow": false,
+      "overflow": [],
+      "errors": []
+    }
+  ]
+}

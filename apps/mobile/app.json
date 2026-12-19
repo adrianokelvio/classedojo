@@ -1,0 +1,41 @@
+{
+  "expo": {
+    "name": "Classoss",
+    "slug": "classoss",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/ossi-head.png",
+    "userInterfaceStyle": "light",
+    "newArchEnabled": true,
+    "splash": {
+      "image": "./assets/ossi.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#D9EFE4"
+    },
+    "ios": {
+      "supportsTablet": true
+    },
+    "android": {
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/ossi.png",
+        "backgroundColor": "#D9EFE4"
+      },
+      "edgeToEdgeEnabled": true,
+      "predictiveBackGestureEnabled": false
+    },
+    "web": {
+      "favicon": "./assets/ossi-head.png",
+      "name": "Classoss",
+      "shortName": "Classoss",
+      "description": "Juntos, a gente evolui. Escola, família e descobertas.",
+      "output": "single"
+    },
+    "scheme": "classoss",
+    "plugins": [
+      "expo-router"
+    ],
+    "experiments": {
+      "baseUrl": "/mobile"
+    }
+  }
+}

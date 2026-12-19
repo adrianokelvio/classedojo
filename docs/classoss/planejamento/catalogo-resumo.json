@@ -1,0 +1,19 @@
+{
+  "total": 214,
+  "por_prefixo": {
+    "ACC": 18,
+    "ADM": 27,
+    "ALU": 40,
+    "ESC": 32,
+    "FAM": 24,
+    "JOG": 13,
+    "PAG": 14,
+    "PRO": 31,
+    "SEG": 15
+  },
+  "por_prioridade": {
+    "P0": 166,
+    "P1": 45,
+    "P2": 3
+  }
+}

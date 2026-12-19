@@ -1,0 +1,23 @@
+{
+  "workspaceName": "Kelvio Rocha Project",
+  "workspaceId": "b88202a5-c74c-46f4-a2a3-ff72babf7bc1",
+  "projectName": "classoss",
+  "projectId": "796f5b3d-1904-49d2-a478-93d4e943576b",
+  "environmentName": "production",
+  "environmentId": "ff6e3551-c5eb-4793-82ec-a9e6fdf1fdb4",
+  "serviceName": "classoss-frontends",
+  "serviceId": "1588efc1-ea4f-44d4-8baf-494ac33a75f6",
+  "scope": "Frontends de demonstração com dados fictícios. Sem backend ou pagamentos reais.",
+  "port": 8080,
+  "deploymentId": "0fc46ac2-7c6b-4f30-9b8f-6419bc8a2dca",
+  "deploymentStatus": "SUCCESS",
+  "panelUrl": "https://classoss-frontends-production.up.railway.app/",
+  "mobilePreviewUrl": "https://classoss-frontends-production.up.railway.app/mobile/",
+  "healthUrl": "https://classoss-frontends-production.up.railway.app/health",
+  "verifiedAt": "2026-10-18T07:45:44.437074+00:00",
+  "verification": "Deployment SUCCESS; health, rotas profundas e assets HTTP 200; bundle publicado idêntico ao build local. Painel com 214 rotas e mobile renderizados; escolha de Lumi, chapéu e persistência após recarga conferidos no navegador.",
+  "screenCount": 214,
+  "childHomeUrl": "https://classoss-frontends-production.up.railway.app/mobile/ALU-008",
+  "httpProof": "deployment/http-mundo-infantil.json",
+  "visualProof": "docs/classoss/planejamento/capturas/mundo-infantil/railway-meu-dia.png"
+}

@@ -1,0 +1,10 @@
+{
+  "case": "ALU015 before fix",
+  "typed": "Rascunho fictício que deve ser preservado.",
+  "afterBack": {
+    "url": "http://127.0.0.1:8081/?draftbefore=text#ALU-008",
+    "dialogShown": 0
+  },
+  "reopened": "",
+  "loss": true
+}

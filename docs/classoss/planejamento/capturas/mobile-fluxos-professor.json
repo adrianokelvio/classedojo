@@ -1,0 +1,21 @@
+{
+  "passed": [
+    "chamada individual, cancelamento do lote, lote confirmado e persistência",
+    "reconhecimento com criança selecionada: revisão/cancelamento e gravação individual",
+    "atividade: validação vazia, prévia cancelada semgravar e publicação local",
+    "recado professor: audiência/revisão cancelável e publicação aparece à família"
+  ],
+  "findings": [
+    {
+      "id": "PRO-001",
+      "issue": "Resumo continua fixo em5presentes mesmo após marcar os6presentes",
+      "steps": "PRO006 → Marcar todos como presentes → Marcar presentes → Confirmar chamada → PRO001"
+    },
+    {
+      "id": "PRO-005→PRO-022",
+      "issue": "Família de Noah abre conversa sobreLia comAnaMartins",
+      "steps": "PRO003 → NoahLima → Conversarcomafamília → PRO022 mostraLia/Ana; esperadoNoah/Rafael"
+    }
+  ],
+  "errors": []
+}

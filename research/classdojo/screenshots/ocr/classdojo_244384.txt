@@ -1,0 +1,43 @@
+screensdesign
+
+Tod ee)
+
+X
+
+Add Subscription Calendar
+
+@
+
+Subscription calendars are read-only feeds of data from
+
+external sources. You can subscribe to this feed to get
+
+events as they are updated by the data provider.
+
+Subscribed to
+
+https://home.classdojo.com/api/calendar-subscripti...
+
+Title
+
+Preview
+
+No Events
+
+Account
+
+iCloud
+
+Color
+
+© Green
+
+Notifications
+
+Event Alerts
+
+. @
+
+Allow events on this calendar to display alerts.
+
+Subscription Details

@@ -1,0 +1,22 @@
+{
+  "passed": [
+    "cadastro adulto: validação vazia, dados fictícios, código inválido/correto, convite e modal cancelar/confirmar",
+    "recado FAM005: confirmação explícita e idempotente",
+    "conversa FAM007: vazio recusado, texto enviado, composer limpo, persistência em reload",
+    "aviso FAM021: revisão e cancelamento sem gravar; confirmação grava um registro",
+    "autorização FAM022: cancelar não grava; aceitar/recusar mantém resposta mais recente"
+  ],
+  "findings": [
+    {
+      "id": "ACC-004",
+      "issue": "Checkbox de termos muda visualmente mas não expõe aria-checked no Expo Web",
+      "steps": "Criar conta → tocar Li os termos → inspecionar checkbox"
+    },
+    {
+      "id": "FAM-006→FAM-007",
+      "issue": "Abrir Secretaria da escola mostra conversa da Profa. Marina",
+      "steps": "FAM006 → Secretaria da escola → Abrir conversa → cabeçalho e mensagem são da Profa. Marina"
+    }
+  ],
+  "errors": []
+}

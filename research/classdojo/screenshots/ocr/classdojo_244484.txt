@@ -1,0 +1,59 @@
+Tod ee)
+
+—_
+
+> |
+
+~
+
+Play it out
+
+Real-world example
+
+Imagine a bakery that makes cookies and
+
+brownies. Cookies take 10 minutes to bake and
+
+use 2 cups of flour each. Brownies take 15 minutes
+
+to bake and use 3 cups of flour each. The bakery
+
+has 5 hours (300 minutes) of oven time and 20
+
+cups of flour available daily. To maximize the
+
+number of items produced, the bakery would set
+
+up a linear programming problem similar to
+
+problem 1, finding the optimal mix of cookies and
+
+brownies to make. This same approach applies to
+
+factories, farms, restaurants, and any business that
+
+needs to allocate limited resources efficiently.
+
+Make ita game
+
+Constraint challenge game
+
+This game helps your child visualize how
+
+constraints work in linear programming. You'll
+
+work together to find the best production plan
+
+under resource limitations.
+
+]
+
+Create a resource budget
+
+Together, decide on simple constraints. For
+
+example: 'We have 10 hours and 12 kg of
+
+materials. Write these down clearly.
+
+Assian resource requirements

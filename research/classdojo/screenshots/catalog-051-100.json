@@ -1,0 +1,502 @@
+[
+  {
+    "index": 51,
+    "file": "classdojo_244425.jpg",
+    "role": "Responsável",
+    "module": "Pontos em casa",
+    "title": "Aba Needs work vazia",
+    "observation": "Perfil Jane com 3 Home points; trocar entre Positive e Needs work e editar habilidades.",
+    "monetization": "CTA Give a reward.",
+    "confidence": "alta para elementos visíveis; vigência e acesso não verificados"
+  },
+  {
+    "index": 52,
+    "file": "classdojo_244427.jpg",
+    "role": "Responsável",
+    "module": "Configuração de pontos",
+    "title": "Editar habilidades Needs work",
+    "observation": "Adicionar habilidade; opção Subtract from point total aparece desativada.",
+    "monetization": "Nenhuma oferta visível.",
+    "confidence": "alta para elementos visíveis; vigência e acesso não verificados"
+  },
+  {
+    "index": 53,
+    "file": "classdojo_244429.jpg",
+    "role": "Responsável",
+    "module": "Configuração de pontos",
+    "title": "Nova habilidade negativa",
+    "observation": "Campo de nome, valor de 1 a 5 e seletor visual de ícones; estado em edição.",
+    "monetization": "Nenhuma oferta visível.",
+    "confidence": "alta para elementos visíveis; vigência e acesso não verificados"
+  },
+  {
+    "index": 54,
+    "file": "classdojo_244430.jpg",
+    "role": "Responsável",
+    "module": "Configuração de pontos",
+    "title": "Habilidade Reading com valor 5",
+    "observation": "Nome Reading digitado no exemplo; valor 5 selecionado na aba de melhoria.",
+    "monetization": "Nenhuma oferta visível.",
+    "confidence": "alta para elementos visíveis; vigência e acesso não verificados"
+  },
+  {
+    "index": 55,
+    "file": "classdojo_244432.jpg",
+    "role": "Responsável",
+    "module": "Configuração de pontos",
+    "title": "Subtração de pontos ativada",
+    "observation": "Habilidade Reading adicionada; chave Subtract from point total ativada.",
+    "monetization": "Nenhuma oferta visível.",
+    "confidence": "alta para elementos visíveis; vigência e acesso não verificados"
+  },
+  {
+    "index": 56,
+    "file": "classdojo_244434.jpg",
+    "role": "Responsável",
+    "module": "Pontos em casa",
+    "title": "Pausa para conversar",
+    "observation": "Modal de um minuto para conversar sobre Reading, com Resolve e Needs Work; indicador -5.",
+    "monetization": "Não é oferta; é confirmação de feedback.",
+    "confidence": "alta para elementos visíveis; vigência e acesso não verificados"
+  },
+  {
+    "index": 57,
+    "file": "classdojo_244437.jpg",
+    "role": "Responsável",
+    "module": "Pontos em casa",
+    "title": "Feedback negativo aplicado",
+    "observation": "Toast -5 for Reading; total doméstico exibido em -2 neste estado.",
+    "monetization": "CTA Give a reward.",
+    "confidence": "alta para elementos visíveis; vigência e acesso não verificados"
+  },
+  {
+    "index": 58,
+    "file": "classdojo_244438.jpg",
+    "role": "Responsável",
+    "module": "Relatórios",
+    "title": "Histórico de pontos da criança",
+    "observation": "Eventos escolares/domésticos, filtros de origem e data, totais, Top skills e See All Point History.",
+    "monetization": "Relatório detalhado; condição de acesso não demonstrada nesta tela.",
+    "confidence": "alta para elementos visíveis; vigência e acesso não verificados"
+  },
+  {
+    "index": 59,
+    "file": "classdojo_244440.jpg",
+    "role": "Responsável",
+    "module": "Relatórios",
+    "title": "Confirmar remoção de evento",
+    "observation": "Modal Remove redeem? informa remoção do relatório e devolução de pontos; cancelar ou remover.",
+    "monetization": "Nenhuma oferta visível.",
+    "confidence": "alta para elementos visíveis; vigência e acesso não verificados"
+  },
+  {
+    "index": 60,
+    "file": "classdojo_244442.jpg",
+    "role": "Responsável",
+    "module": "Relatórios",
+    "title": "Resumo por habilidades e feedback",
+    "observation": "Top Skills, Percent Positive 83%, 5 positivos e 1 Needs work; Point Streaks e Points by Day.",
+    "monetization": "Condição de acesso não demonstrada nesta tela.",
+    "confidence": "alta para elementos visíveis; vigência e acesso não verificados"
+  },
+  {
+    "index": 61,
+    "file": "classdojo_244443.jpg",
+    "role": "Responsável",
+    "module": "Relatórios",
+    "title": "Sequência e gráfico diário",
+    "observation": "Continuação vertical do relatório: dias com pontos e gráfico; convite para atribuir pontos em casa.",
+    "monetization": "CTA Give Points para uso, sem preço.",
+    "confidence": "alta para elementos visíveis; vigência e acesso não verificados"
+  },
+  {
+    "index": 62,
+    "file": "classdojo_244445.jpg",
+    "role": "Responsável",
+    "module": "Relatórios",
+    "title": "Filtro por data",
+    "observation": "Seleção This week, This month, This year 2025 e Last year 2024.",
+    "monetization": "As datas são conteúdo da captura, não data atual comprovada.",
+    "confidence": "alta para elementos visíveis; vigência e acesso não verificados"
+  },
+  {
+    "index": 63,
+    "file": "classdojo_244447.jpg",
+    "role": "Responsável",
+    "module": "Relatórios",
+    "title": "Resultado mensal",
+    "observation": "Filtro This month aplicado com totais e Percent Positive.",
+    "monetization": "Condição de acesso não demonstrada nesta tela.",
+    "confidence": "alta para elementos visíveis; vigência e acesso não verificados"
+  },
+  {
+    "index": 64,
+    "file": "classdojo_244449.jpg",
+    "role": "Responsável",
+    "module": "Relatórios",
+    "title": "Filtro por origem",
+    "observation": "Selecionar All Points, School, All School Points, Home, All Home Points e uma pessoa.",
+    "monetization": "Condição de acesso não demonstrada nesta tela.",
+    "confidence": "alta para elementos visíveis; vigência e acesso não verificados"
+  },
+  {
+    "index": 65,
+    "file": "classdojo_244450.jpg",
+    "role": "Responsável",
+    "module": "Acesso da criança",
+    "title": "Escolher dispositivo de login",
+    "observation": "Na aba Kids, Student login abre This device ou Different device; perfil sem turmas ativas.",
+    "monetization": "Nenhuma oferta visível.",
+    "confidence": "alta para elementos visíveis; vigência e acesso não verificados"
+  },
+  {
+    "index": 66,
+    "file": "classdojo_244452.jpg",
+    "role": "Responsável",
+    "module": "Relatórios",
+    "title": "Visão completa de eventos",
+    "observation": "Histórico inclui -5 Reading e eventos positivos, com filtros de origem/data e totais.",
+    "monetization": "Condição de acesso não demonstrada nesta tela.",
+    "confidence": "alta para elementos visíveis; vigência e acesso não verificados"
+  },
+  {
+    "index": 67,
+    "file": "classdojo_244454.jpg",
+    "role": "Responsável",
+    "module": "Pontos em casa",
+    "title": "Grade de habilidades positivas",
+    "observation": "Atalhos de rotinas como alimentação, banho, leitura, dever de casa e ajudar; botão recompensa.",
+    "monetization": "Recurso associado ao uso doméstico, sem preço nesta tela.",
+    "confidence": "alta para elementos visíveis; vigência e acesso não verificados"
+  },
+  {
+    "index": 68,
+    "file": "classdojo_244455.jpg",
+    "role": "Responsável",
+    "module": "Mensagens",
+    "title": "Chat sem escola conectada",
+    "observation": "Estado vazio indica adicionar estudante para receber comunicados e mensagens dos professores; convite Add family.",
+    "monetization": "Aquisição e ativação por vínculo escolar e familiar.",
+    "confidence": "alta para elementos visíveis; vigência e acesso não verificados"
+  },
+  {
+    "index": 69,
+    "file": "classdojo_244457.jpg",
+    "role": "Responsável",
+    "module": "Família",
+    "title": "Gerenciar família",
+    "observation": "Página informa que assinante Plus pode compartilhar assinatura com até três outros familiares.",
+    "monetization": "Benefício de assinatura familiar explícito.",
+    "confidence": "alta para elementos visíveis; vigência e acesso não verificados"
+  },
+  {
+    "index": 70,
+    "file": "classdojo_244458.jpg",
+    "role": "Responsável",
+    "module": "Família",
+    "title": "Selecionar criança para convite",
+    "observation": "Seleciona quais filhos compartilhar; botão Send invite code.",
+    "monetization": "Compartilhamento do benefício familiar.",
+    "confidence": "alta para elementos visíveis; vigência e acesso não verificados"
+  },
+  {
+    "index": 71,
+    "file": "classdojo_244460.jpg",
+    "role": "Responsável",
+    "module": "Família",
+    "title": "Meios de compartilhar convite",
+    "observation": "Folha com Messages, Other e Copy invitation.",
+    "monetization": "Convite é mecanismo de expansão familiar.",
+    "confidence": "alta para elementos visíveis; vigência e acesso não verificados"
+  },
+  {
+    "index": 72,
+    "file": "classdojo_244462.jpg",
+    "role": "Responsável",
+    "module": "Família",
+    "title": "Convite copiado",
+    "observation": "Mensagem do sistema confirma convite copiado, com texto e URL de convite.",
+    "monetization": "Estado de sucesso; não reproduzir código em material público.",
+    "confidence": "alta para elementos visíveis; vigência e acesso não verificados"
+  },
+  {
+    "index": 73,
+    "file": "classdojo_244464.jpg",
+    "role": "Responsável",
+    "module": "Dojo Sparks",
+    "title": "Oferta de leitura com Sparky",
+    "observation": "Learning, guia Dojo Sparks, apresenta escuta, adaptação e abordagem fônica com personagem azul.",
+    "monetization": "Start my free week; rodapé 7 day free trial. Cancel anytime.",
+    "confidence": "alta para elementos visíveis; vigência e acesso não verificados"
+  },
+  {
+    "index": 74,
+    "file": "classdojo_244465.jpg",
+    "role": "Responsável",
+    "module": "Dojo Sparks",
+    "title": "Demonstração de leitura em vídeo",
+    "observation": "Mesmo módulo com demonstração de criança usando o produto e controle Sound on.",
+    "monetization": "Repete oferta de semana gratuita.",
+    "confidence": "alta para elementos visíveis; vigência e acesso não verificados"
+  },
+  {
+    "index": 75,
+    "file": "classdojo_244467.jpg",
+    "role": "Responsável",
+    "module": "Dojo Sparks",
+    "title": "Benefícios e depoimento",
+    "observation": "Progressão e lições curtas com menção a 15 minutos diários; depoimento promocional.",
+    "monetization": "Repete CTA de teste de sete dias; não comprova oferta vigente.",
+    "confidence": "alta para elementos visíveis; vigência e acesso não verificados"
+  },
+  {
+    "index": 76,
+    "file": "classdojo_244468.jpg",
+    "role": "Responsável",
+    "module": "Homework Helper",
+    "title": "Entrada do assistente de dever",
+    "observation": "Learning, guia Homework Helper, selo Plus e Snap a pic; link sobre IA/dados.",
+    "monetization": "Try for free sugere degustação, sem condições completas.",
+    "confidence": "alta para elementos visíveis; vigência e acesso não verificados"
+  },
+  {
+    "index": 77,
+    "file": "classdojo_244470.jpg",
+    "role": "Responsável",
+    "module": "Permissões",
+    "title": "Permissão de câmera iOS",
+    "observation": "Diálogo do sistema pede acesso à câmera para captura e envio de imagens.",
+    "monetization": "Sem preço; permissão contextual.",
+    "confidence": "alta para elementos visíveis; vigência e acesso não verificados"
+  },
+  {
+    "index": 78,
+    "file": "classdojo_244472.jpg",
+    "role": "Responsável",
+    "module": "Homework Helper",
+    "title": "Orientação de captura",
+    "observation": "Modal pede somente dever enquadrado, sem rostos, nomes ou informações pessoais.",
+    "monetization": "Sem preço; aviso de minimização de dados.",
+    "confidence": "alta para elementos visíveis; vigência e acesso não verificados"
+  },
+  {
+    "index": 79,
+    "file": "classdojo_244474.jpg",
+    "role": "Responsável",
+    "module": "Homework Helper",
+    "title": "Câmera do dever",
+    "observation": "Enquadramento de folha de problemas, disparador e controles de câmera.",
+    "monetization": "Sem preço.",
+    "confidence": "alta para elementos visíveis; vigência e acesso não verificados"
+  },
+  {
+    "index": 80,
+    "file": "classdojo_244475.jpg",
+    "role": "Responsável",
+    "module": "Homework Helper",
+    "title": "Confirmar foto",
+    "observation": "Revisão da foto com Retake e Use Photo.",
+    "monetization": "Sem preço.",
+    "confidence": "alta para elementos visíveis; vigência e acesso não verificados"
+  },
+  {
+    "index": 81,
+    "file": "classdojo_244477.jpg",
+    "role": "Responsável",
+    "module": "Homework Helper",
+    "title": "Processamento",
+    "observation": "Folha de carregamento Summarizing the learning goal sobre foto.",
+    "monetization": "Estado de processamento; não demonstra precisão da IA.",
+    "confidence": "alta para elementos visíveis; vigência e acesso não verificados"
+  },
+  {
+    "index": 82,
+    "file": "classdojo_244479.jpg",
+    "role": "Responsável",
+    "module": "Homework Helper",
+    "title": "Resultado do assistente",
+    "observation": "Identifica Linear Programming and Algebra Problem Set; três caminhos Get caught up, How to help e Play it out.",
+    "monetization": "Condição de assinatura não demonstrada no resultado isolado.",
+    "confidence": "alta para elementos visíveis; vigência e acesso não verificados"
+  },
+  {
+    "index": 83,
+    "file": "classdojo_244480.jpg",
+    "role": "Responsável",
+    "module": "Homework Helper",
+    "title": "Explicar conceitos ao responsável",
+    "observation": "Modal Get caught up com conceitos, termos e restrições em programação linear.",
+    "monetization": "Valor premium é ajuda ao adulto.",
+    "confidence": "alta para elementos visíveis; vigência e acesso não verificados"
+  },
+  {
+    "index": 84,
+    "file": "classdojo_244482.jpg",
+    "role": "Responsável",
+    "module": "Homework Helper",
+    "title": "Orientar como ajudar",
+    "observation": "Modal How to help com estratégias para explicar e acompanhar a tarefa.",
+    "monetization": "Valor premium é ajuda ao adulto.",
+    "confidence": "alta para elementos visíveis; vigência e acesso não verificados"
+  },
+  {
+    "index": 85,
+    "file": "classdojo_244484.jpg",
+    "role": "Responsável",
+    "module": "Homework Helper",
+    "title": "Atividade prática relacionada",
+    "observation": "Modal Play it out transforma conceitos em exemplo real e atividade.",
+    "monetization": "Valor premium é ajuda ao adulto.",
+    "confidence": "alta para elementos visíveis; vigência e acesso não verificados"
+  },
+  {
+    "index": 86,
+    "file": "classdojo_244486.jpg",
+    "role": "Responsável",
+    "module": "Homework Helper",
+    "title": "Avaliação e remoção do histórico",
+    "observation": "Resultado tem polegares de utilidade e Remove from history.",
+    "monetization": "Feedback para o produto; sem preço.",
+    "confidence": "alta para elementos visíveis; vigência e acesso não verificados"
+  },
+  {
+    "index": 87,
+    "file": "classdojo_244487.jpg",
+    "role": "Responsável",
+    "module": "Recursos",
+    "title": "Biblioteca e conversa em família",
+    "observation": "Magic Books com 2000+ interactive books e Start reading; cartão Table Topics.",
+    "monetization": "Biblioteca promovida; acesso integral depende da oferta mostrada nas telas seguintes.",
+    "confidence": "alta para elementos visíveis; vigência e acesso não verificados"
+  },
+  {
+    "index": 88,
+    "file": "classdojo_244489.jpg",
+    "role": "Responsável",
+    "module": "Assinatura",
+    "title": "Plus Scholar: dever de casa",
+    "observation": "Comparação Basic e Scholar, assistente e 2000+ livros só Scholar; relatório, fotos, mensagens e calendário nos dois.",
+    "monetization": "Captura mostra $99.99 billed annually e Cancel anytime in the App Store; moeda/região/vigência não comprovadas.",
+    "confidence": "alta para elementos visíveis; vigência e acesso não verificados"
+  },
+  {
+    "index": 89,
+    "file": "classdojo_244491.jpg",
+    "role": "Responsável",
+    "module": "Assinatura",
+    "title": "Plus Scholar: biblioteca",
+    "observation": "Variação do mesmo paywall enfatiza Fuel their imagination e livros.",
+    "monetization": "Mesmo $99.99 billed annually; não interpretar como preço brasileiro atual.",
+    "confidence": "alta para elementos visíveis; vigência e acesso não verificados"
+  },
+  {
+    "index": 90,
+    "file": "classdojo_244493.jpg",
+    "role": "Responsável",
+    "module": "Recursos",
+    "title": "Pergunta para conversar em família",
+    "observation": "Table Topics com pergunta sobre jogo a criar; Magic Books e atalhos Home points e Whose turn?.",
+    "monetization": "Biblioteca premium aparece junto a utilidades domésticas.",
+    "confidence": "alta para elementos visíveis; vigência e acesso não verificados"
+  },
+  {
+    "index": 91,
+    "file": "classdojo_244495.jpg",
+    "role": "Responsável",
+    "module": "Recursos",
+    "title": "Biblioteca de vídeos e utilidades",
+    "observation": "Atalhos Home points, Whose turn?, Music, Brush timer; Growth Mindset e Perseverance em vídeo.",
+    "monetization": "Recursos mantêm retorno ao aplicativo; acesso exato não demonstrado.",
+    "confidence": "alta para elementos visíveis; vigência e acesso não verificados"
+  },
+  {
+    "index": 92,
+    "file": "classdojo_244497.jpg",
+    "role": "Responsável",
+    "module": "Pontos em casa",
+    "title": "Acesso doméstico pelos recursos",
+    "observation": "Mesmo perfil de pontos Jane aberto a partir de Resources.",
+    "monetization": "Integra módulo de recursos ao hábito doméstico.",
+    "confidence": "alta para elementos visíveis; vigência e acesso não verificados"
+  },
+  {
+    "index": 93,
+    "file": "classdojo_244499.jpg",
+    "role": "Responsável",
+    "module": "Utilidades domésticas",
+    "title": "Sortear de quem é a vez",
+    "observation": "Modal Whose turn? com silhueta e botão aleatório.",
+    "monetization": "Sem preço.",
+    "confidence": "alta para elementos visíveis; vigência e acesso não verificados"
+  },
+  {
+    "index": 94,
+    "file": "classdojo_244501.jpg",
+    "role": "Responsável",
+    "module": "Utilidades domésticas",
+    "title": "Resultado do sorteio",
+    "observation": "Modal It is Jane’s turn! com avatar e botão de sortear novamente.",
+    "monetization": "Sem preço.",
+    "confidence": "alta para elementos visíveis; vigência e acesso não verificados"
+  },
+  {
+    "index": 95,
+    "file": "classdojo_244503.jpg",
+    "role": "Responsável",
+    "module": "Utilidades domésticas",
+    "title": "Escolher música",
+    "observation": "Sleep music oferece Calm e Sleep.",
+    "monetization": "Sem preço.",
+    "confidence": "alta para elementos visíveis; vigência e acesso não verificados"
+  },
+  {
+    "index": 96,
+    "file": "classdojo_244504.jpg",
+    "role": "Responsável",
+    "module": "Utilidades domésticas",
+    "title": "Tocar música Calm",
+    "observation": "Player no modal com pausar e avançar/voltar.",
+    "monetization": "Sem preço.",
+    "confidence": "alta para elementos visíveis; vigência e acesso não verificados"
+  },
+  {
+    "index": 97,
+    "file": "classdojo_244507.jpg",
+    "role": "Responsável",
+    "module": "Utilidades domésticas",
+    "title": "Tocar música Sleep",
+    "observation": "Variação do player para dormir.",
+    "monetization": "Sem preço.",
+    "confidence": "alta para elementos visíveis; vigência e acesso não verificados"
+  },
+  {
+    "index": 98,
+    "file": "classdojo_244508.jpg",
+    "role": "Criança com responsável",
+    "module": "Utilidades domésticas",
+    "title": "Iniciar escovação",
+    "observation": "Tela Are you ready? com escova ilustrada e Let’s go!.",
+    "monetization": "Sem preço.",
+    "confidence": "alta para elementos visíveis; vigência e acesso não verificados"
+  },
+  {
+    "index": 99,
+    "file": "classdojo_244510.jpg",
+    "role": "Criança com responsável",
+    "module": "Utilidades domésticas",
+    "title": "Timer de escovação ativo",
+    "observation": "Contagem 1:57, bolhas e controle de pausa.",
+    "monetization": "Sem preço; incentivo à rotina.",
+    "confidence": "alta para elementos visíveis; vigência e acesso não verificados"
+  },
+  {
+    "index": 100,
+    "file": "classdojo_244512.jpg",
+    "role": "Responsável/Criança",
+    "module": "Vídeos",
+    "title": "Player de vídeo em tela cheia",
+    "observation": "Controles nativos de reprodução e progresso; conteúdo da cena não legível no estado.",
+    "monetization": "Não classificar como módulo separado somente pelo player.",
+    "confidence": "alta para elementos visíveis; vigência e acesso não verificados"
+  }
+]

@@ -1,0 +1,110 @@
+{
+  "date": "2026-10-18T07:07:43.917Z",
+  "surface": "Expo Web mobile em 390 × 844; contextos separados; dados fictícios",
+  "scope": "Somente regressões reportadas e snapshots finais",
+  "passed": 8,
+  "total": 8,
+  "failures": [],
+  "results": [
+    {
+      "name": "ACC-009 → ACC-010: recuperação abre a etapa correta",
+      "status": "corrigido e retestado",
+      "detail": "Recuperação simulada passa por ACC-010 e retorna ao login ACC-003; não abre ACC-005 de cadastro.",
+      "errors": []
+    },
+    {
+      "name": "FAM-009: recusar presença permanece negativo após recarga",
+      "status": "corrigido e retestado",
+      "detail": "Resposta negativa persiste; troca de confirmação positiva para negativa atualiza a apresentação sem falsa confirmação.",
+      "errors": []
+    },
+    {
+      "name": "FAM-006 → FAM-007: Secretaria e Marina têm destinatários e históricos separados",
+      "status": "corrigido e retestado",
+      "detail": [
+        "Secretaria selecionada: mensagem fictícia enviada e persistida no armazenamento local.",
+        "Recarga completa preservou destinatário Secretaria e sua mensagem.",
+        "Marina tem histórico próprio, preservado após recarga, sem mensagem da Secretaria.",
+        "Volta à Secretaria e nova recarga mantêm os históricos separados."
+      ],
+      "errors": [],
+      "evidence": "mobile-secretary-final-retest.json"
+    },
+    {
+      "name": "PRO-005 → PRO-022: Noah/Rafael separados de Lia/Ana",
+      "status": "corrigido e retestado",
+      "detail": "Noah abre Rafael; Lia abre Ana; texto de cada thread permanece no seu contexto.",
+      "errors": []
+    },
+    {
+      "name": "PRO-001: contador de presentes acompanha chamada",
+      "status": "corrigido e retestado",
+      "detail": "Resumo muda de 6 para 5 após marcar Noah ausente; acompanha a chamada.",
+      "errors": []
+    },
+    {
+      "name": "students=[]: PRO-005/010/022 apresentam vazio sem crash",
+      "status": "corrigido e retestado",
+      "detail": [
+        {
+          "id": "PRO-005",
+          "text": "\nclassoss.\nDemonstração\n\nCada conexão começa com cuidado\nAinda não há uma criança vinculada a este exemplo de turma.\nVoltar às minhas turmas\n\nHoje\n\nTurma\n\nAtividades\n\nConversas\n\nMais"
+        },
+        {
+          "id": "PRO-010",
+          "text": "\nclassoss.\nDemonstração\n\nCada conexão começa com cuidado\nAinda não há uma criança vinculada a este exemplo de turma.\nVoltar às minhas turmas\n\nHoje\n\nTurma\n\nAtividades\n\nConversas\n\nMais"
+        },
+        {
+          "id": "PRO-022",
+          "text": "\nclassoss.\nDemonstração\n\nCada conexão começa com cuidado\nAinda não há uma criança vinculada a este exemplo de turma.\nVoltar às minhas turmas\n\nHoje\n\nTurma\n\nAtividades\n\nConversas\n\nMais"
+        }
+      ],
+      "errors": []
+    },
+    {
+      "name": "ACC-004: checkbox dos termos expõe estado acessível",
+      "status": "corrigido e retestado",
+      "detail": "aria-checked false→true confirmado no Expo Web.",
+      "errors": []
+    },
+    {
+      "name": "Snapshots finais em 390 px: cabeçalho, símbolo, alvos e idioma",
+      "status": "corrigido e retestado",
+      "detail": [
+        {
+          "id": "FAM-001",
+          "file": "mobile-fam-001-390.png",
+          "headerBack": "48x48",
+          "headerHelp": "48x48",
+          "lang": "pt-BR",
+          "overflow": []
+        },
+        {
+          "id": "PRO-001",
+          "file": "mobile-pro-001-390.png",
+          "headerBack": "48x48",
+          "headerHelp": "48x48",
+          "lang": "pt-BR",
+          "overflow": []
+        },
+        {
+          "id": "ALU-008",
+          "file": "mobile-alu-008-390.png",
+          "headerBack": "48x48",
+          "headerHelp": "48x48",
+          "lang": "pt-BR",
+          "overflow": []
+        },
+        {
+          "id": "ACC-004",
+          "file": "mobile-acc-004-390.png",
+          "headerBack": "48x48",
+          "headerHelp": "48x48",
+          "lang": "pt-BR",
+          "overflow": []
+        }
+      ],
+      "errors": []
+    }
+  ]
+}

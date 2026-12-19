@@ -1,0 +1,24 @@
+node_modules/
+dist/
+.expo/
+.expo-shared/
+.env
+.env.*
+!.env.example
+.DS_Store
+playwright-report/
+test-results/
+.railway/
+coverage/
+*.tsbuildinfo
+
+# Referências locais com identificadores privados de terceiros.
+research/classdojo/screenshots/ocr/classdojo_244347.txt
+research/classdojo/screenshots/ocr/classdojo_244383.txt
+research/classdojo/screenshots/ocr/classdojo_244462.txt
+research/classdojo/screenshots/previews/classdojo_244347.jpg
+research/classdojo/screenshots/previews/classdojo_244383.jpg
+research/classdojo/screenshots/previews/classdojo_244462.jpg
+research/classdojo/screenshots/contact-01.jpg
+research/classdojo/screenshots/contact-02.jpg
+research/classdojo/screenshots/contact-03.jpg

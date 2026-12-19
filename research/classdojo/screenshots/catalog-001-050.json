@@ -1,0 +1,502 @@
+[
+  {
+    "index": 1,
+    "file": "classdojo_244333.jpg",
+    "role": "pré-login",
+    "module": "abertura",
+    "title": "Welcome to ClassDojo",
+    "observation": "Splash com mascote e nome do produto, sem ação visível.",
+    "monetization": "Sem oferta visível.",
+    "confidence": "alta"
+  },
+  {
+    "index": 2,
+    "file": "classdojo_244335.jpg",
+    "role": "pré-login",
+    "module": "entrada",
+    "title": "Seleção adulto ou aluno",
+    "observation": "Tela inicial separa I am an adult e I am a student; há Log in no topo.",
+    "monetization": "Sem oferta visível.",
+    "confidence": "alta"
+  },
+  {
+    "index": 3,
+    "file": "classdojo_244337.jpg",
+    "role": "adulto em cadastro",
+    "module": "seleção de papel",
+    "title": "Happier Classrooms",
+    "observation": "Escolhas Parent, Teacher e School Leader em cartões, além de voltar e Log in.",
+    "monetization": "Sem oferta visível.",
+    "confidence": "alta"
+  },
+  {
+    "index": 4,
+    "file": "classdojo_244339.jpg",
+    "role": "responsável em cadastro",
+    "module": "autenticação",
+    "title": "Enter your email address",
+    "observation": "Email, Continue inicialmente desabilitado, login existente e provedores Google e Apple.",
+    "monetization": "Sem oferta visível.",
+    "confidence": "alta"
+  },
+  {
+    "index": 5,
+    "file": "classdojo_244340.jpg",
+    "role": "responsável em cadastro",
+    "module": "cadastro familiar",
+    "title": "Create parent account: formulário vazio",
+    "observation": "Campos de nome/sobrenome, email já presente e senha; botão Create free account inativo.",
+    "monetization": "Cadastro explicitamente gratuito.",
+    "confidence": "alta"
+  },
+  {
+    "index": 6,
+    "file": "classdojo_244342.jpg",
+    "role": "responsável em cadastro",
+    "module": "cadastro familiar",
+    "title": "Create parent account: envio",
+    "observation": "Formulário preenchido, requisitos da senha sinalizados e indicador Signing up sobre o formulário.",
+    "monetization": "Cadastro gratuito; sem cobrança nesta tela.",
+    "confidence": "alta"
+  },
+  {
+    "index": 7,
+    "file": "classdojo_244344.jpg",
+    "role": "responsável",
+    "module": "Plus/paywall",
+    "title": "Unlock the full ClassDojo experience",
+    "observation": "Oferta fechável no X com relatórios, histórico de fotos, mensagens e pontos domésticos; anual pré-selecionado, mensal alternativo.",
+    "monetization": "Símbolo $: 9.99/mês ou 69.99/ano apresentado como 5.83/mês; 7 dias de teste; prova social de 1M assinantes; valores históricos da captura, sem validar moeda/região.",
+    "confidence": "alta"
+  },
+  {
+    "index": 8,
+    "file": "classdojo_244347.jpg",
+    "role": "responsável",
+    "module": "checkout de assinatura",
+    "title": "App Store: Plus Basic",
+    "observation": "Sheet nativo App Store solicita confirmação no botão lateral; mostra trial de uma semana, renovação e conta da loja.",
+    "monetization": "69.99/ano após trial, com data de início de cobrança 15/12/2025; é evidência da oferta capturada, não preço vigente.",
+    "confidence": "alta"
+  },
+  {
+    "index": 9,
+    "file": "classdojo_244349.jpg",
+    "role": "responsável",
+    "module": "checkout de assinatura",
+    "title": "Compra confirmada",
+    "observation": "Alerta sobre o paywall indica compra bem-sucedida e botão OK.",
+    "monetization": "Estado de confirmação da assinatura no material fornecido; nenhuma compra feita nesta pesquisa.",
+    "confidence": "alta"
+  },
+  {
+    "index": 10,
+    "file": "classdojo_244351.jpg",
+    "role": "responsável",
+    "module": "conexão escolar",
+    "title": "Are you joining your kid’s class or group?",
+    "observation": "Escolha entre entrar em turma/grupo e não entrar; comunica mensagens, atualizações e memórias.",
+    "monetization": "Sem oferta visível.",
+    "confidence": "alta"
+  },
+  {
+    "index": 11,
+    "file": "classdojo_244353.jpg",
+    "role": "responsável",
+    "module": "conexão escolar",
+    "title": "Enter your invite code",
+    "observation": "Campo de código com leitor QR, botão Submit e caminho Find your teacher; teclado aberto.",
+    "monetization": "Sem oferta visível.",
+    "confidence": "alta"
+  },
+  {
+    "index": 12,
+    "file": "classdojo_244355.jpg",
+    "role": "responsável",
+    "module": "onboarding por intenção",
+    "title": "What brings you to ClassDojo today?",
+    "observation": "Opções: turma, Islands, Sparks, aprendizagem de casa, experiência de aluno, experiência de professor e outro motivo.",
+    "monetization": "Descoberta de produtos domésticos além da conexão escolar.",
+    "confidence": "alta"
+  },
+  {
+    "index": 13,
+    "file": "classdojo_244357.jpg",
+    "role": "responsável",
+    "module": "Dojo Islands/onboarding",
+    "title": "Explore Dojo Islands",
+    "observation": "Sheet sobre o seletor de intenção oferece Add my child para brincar/conectar/explorar; Log out alternativo.",
+    "monetization": "Entrada de produto doméstico; nenhum preço visível.",
+    "confidence": "alta"
+  },
+  {
+    "index": 14,
+    "file": "classdojo_244359.jpg",
+    "role": "responsável",
+    "module": "gestão familiar",
+    "title": "Add child",
+    "observation": "Modal com avatar, nome da criança e botão Add child; teclado aberto.",
+    "monetization": "Sem oferta visível.",
+    "confidence": "alta"
+  },
+  {
+    "index": 15,
+    "file": "classdojo_244361.jpg",
+    "role": "responsável",
+    "module": "notificações",
+    "title": "Pedido contextual de notificações",
+    "observation": "Pré-prompt sobre Home pede permissão para mensagens/atualizações com Not now e Allow.",
+    "monetization": "Sem preço; Home de contexto familiar.",
+    "confidence": "alta"
+  },
+  {
+    "index": 16,
+    "file": "classdojo_244363.jpg",
+    "role": "responsável Plus",
+    "module": "notificações/benefícios",
+    "title": "Permissão do sistema e Member Perks",
+    "observation": "Prompt nativo de notificações sobre Home; tooltip Member Perks informa ofertas de marcas para assinantes Plus.",
+    "monetization": "Benefício adicional de mais de $250 em ofertas; não é desconto comprovado recebido.",
+    "confidence": "alta"
+  },
+  {
+    "index": 17,
+    "file": "classdojo_244365.jpg",
+    "role": "responsável",
+    "module": "segurança da conta",
+    "title": "Verify your email",
+    "observation": "Home vazia com Story/Calendar e banner de verificação; Verify e Update; tabs Home, Kids, Points, Chats, Learning.",
+    "monetization": "Ícone Plus persiste no topo, sem nova oferta.",
+    "confidence": "alta"
+  },
+  {
+    "index": 18,
+    "file": "classdojo_244366.jpg",
+    "role": "responsável",
+    "module": "segurança da conta",
+    "title": "Email sent",
+    "observation": "Mesma Home com toast de envio do email de verificação; banner Verify continua.",
+    "monetization": "Sem nova oferta visível.",
+    "confidence": "alta"
+  },
+  {
+    "index": 19,
+    "file": "classdojo_244368.jpg",
+    "role": "responsável",
+    "module": "segurança da conta",
+    "title": "Email verified e convite à verificação em duas etapas",
+    "observation": "Toast confirma email verificado e banner Try 2-step verification com Turn it on e fechar.",
+    "monetization": "Sem cobrança; recomendação de segurança.",
+    "confidence": "alta"
+  },
+  {
+    "index": 20,
+    "file": "classdojo_244370.jpg",
+    "role": "responsável",
+    "module": "segurança da conta",
+    "title": "Try 2-step verification",
+    "observation": "Home vazia com o mesmo banner de autenticação em duas etapas, agora sem toast.",
+    "monetization": "Sem oferta visível.",
+    "confidence": "alta"
+  },
+  {
+    "index": 21,
+    "file": "classdojo_244372.jpg",
+    "role": "responsável Plus",
+    "module": "configurações",
+    "title": "Account settings",
+    "observation": "Configura senha, 2-step, família, Face ID para voltar como responsável, notificações, três idiomas distintos, ajuda/termos; texto identifica ClassDojo iOS App e versão17.44.0-12987.",
+    "monetization": "Status ClassDojo Plus Subscriber e entrada Dojo Sparks; não se vê preço.",
+    "confidence": "alta"
+  },
+  {
+    "index": 22,
+    "file": "classdojo_244374.jpg",
+    "role": "responsável",
+    "module": "Home/Stories",
+    "title": "Story vazio",
+    "observation": "Home sem banners, com ilustração e mensagem de que ainda não há posts; cinco tabs familiares.",
+    "monetization": "Ícone Plus no topo; sem bloqueio de conteúdo visível.",
+    "confidence": "alta"
+  },
+  {
+    "index": 23,
+    "file": "classdojo_244375.jpg",
+    "role": "responsável Plus",
+    "module": "calendário",
+    "title": "Calendar vazio e sync desligado",
+    "observation": "Aba Calendar apresenta nenhum evento e toggle Calendar sync com estrela associada à linguagem visual Plus.",
+    "monetization": "Sinal de funcionalidade Plus, mas a imagem isolada não comprova bloqueio para conta grátis.",
+    "confidence": "alta"
+  },
+  {
+    "index": 24,
+    "file": "classdojo_244377.jpg",
+    "role": "responsável",
+    "module": "consentimento",
+    "title": "We need parent permission to continue",
+    "observation": "Tela Plus pede consentimento antes de dados educacionais e certas funções premium/domésticas; informa desenho privado, consentimento único e login compartilhado.",
+    "monetization": "Consentimento ligado a premium e uso fora da escola, sem preço.",
+    "confidence": "alta"
+  },
+  {
+    "index": 25,
+    "file": "classdojo_244378.jpg",
+    "role": "responsável",
+    "module": "consentimento",
+    "title": "Detalhes e duas autorizações",
+    "observation": "Avisos em acordeões; duas caixas marcadas tratam de informação pessoal e uso/compartilhamento de registros educacionais para premium; Do this later e Accept and continue.",
+    "monetization": "Uso premium é explicitamente uma finalidade declarada de consentimento.",
+    "confidence": "alta"
+  },
+  {
+    "index": 26,
+    "file": "classdojo_244380.jpg",
+    "role": "responsável Plus",
+    "module": "calendário/integração",
+    "title": "Escolher Apple ou Google Calendar",
+    "observation": "Action sheet no app familiar oferece sincronizar todos eventos de turma/escola para Apple ou Google, ou cancelar.",
+    "monetization": "Calendar sync conserva estrela Plus; sem novo preço.",
+    "confidence": "alta"
+  },
+  {
+    "index": 27,
+    "file": "classdojo_244383.jpg",
+    "role": "responsável",
+    "module": "integração do sistema",
+    "title": "Add Subscription Calendar: URL",
+    "observation": "Sheet nativo de assinatura de calendário explica feed somente leitura, mostra URL de assinatura e botão Find; teclado aberto.",
+    "monetization": "Sem oferta visível; não registrar nem reutilizar URL individual.",
+    "confidence": "alta"
+  },
+  {
+    "index": 28,
+    "file": "classdojo_244384.jpg",
+    "role": "responsável",
+    "module": "integração do sistema",
+    "title": "Add Subscription Calendar: configuração",
+    "observation": "Sheet de calendário mostra título, preview sem eventos, conta iCloud, cor, alertas e confirmação no topo.",
+    "monetization": "Sem oferta visível.",
+    "confidence": "alta"
+  },
+  {
+    "index": 29,
+    "file": "classdojo_244386.jpg",
+    "role": "responsável",
+    "module": "integração do sistema",
+    "title": "Calendars do sistema",
+    "observation": "Lista nativa iCloud com calendários existentes, item de calendário assinado e aviso Verify Account Information.",
+    "monetization": "Sem oferta visível. Não prova eventos entregues com sucesso.",
+    "confidence": "alta"
+  },
+  {
+    "index": 30,
+    "file": "classdojo_244387.jpg",
+    "role": "responsável Plus",
+    "module": "calendário",
+    "title": "Calendar sync ligado",
+    "observation": "Retorno à aba Calendar com toggle roxo ligado; estado de nenhum evento permanece.",
+    "monetization": "Sinal Plus persiste; não comprova direito de contas gratuitas.",
+    "confidence": "alta"
+  },
+  {
+    "index": 31,
+    "file": "classdojo_244389.jpg",
+    "role": "responsável",
+    "module": "gestão familiar",
+    "title": "Kids",
+    "observation": "Criança listada com Student login e View report; tooltip explica relatório; há Add child e Add code.",
+    "monetization": "Sem novo preço.",
+    "confidence": "alta"
+  },
+  {
+    "index": 32,
+    "file": "classdojo_244391.jpg",
+    "role": "responsável",
+    "module": "relatórios",
+    "title": "Introdução à nova experiência de Progress Reports",
+    "observation": "Relatório da criança vazio ao fundo, filtros All Points/This week e tutorial em sheet.",
+    "monetization": "Relatório no fluxo após assinatura; a tela não prova gating na conta gratuita.",
+    "confidence": "alta"
+  },
+  {
+    "index": 33,
+    "file": "classdojo_244393.jpg",
+    "role": "responsável",
+    "module": "relatórios/tutorial",
+    "title": "Points History",
+    "observation": "Etapa do tutorial apresenta histórico de pontos como informação do dia escolar; relatório continua ao fundo.",
+    "monetization": "Sem nova oferta ou preço.",
+    "confidence": "alta"
+  },
+  {
+    "index": 34,
+    "file": "classdojo_244395.jpg",
+    "role": "responsável",
+    "module": "relatórios/tutorial",
+    "title": "Top Skills",
+    "observation": "Etapa explica habilidades de destaque por semana, mês e ano.",
+    "monetization": "Sem nova oferta ou preço.",
+    "confidence": "alta"
+  },
+  {
+    "index": 35,
+    "file": "classdojo_244397.jpg",
+    "role": "responsável",
+    "module": "relatórios/tutorial",
+    "title": "Daily Activity",
+    "observation": "Etapa comunica acompanhamento da distribuição de pontos ao longo do dia.",
+    "monetization": "Sem nova oferta ou preço.",
+    "confidence": "alta"
+  },
+  {
+    "index": 36,
+    "file": "classdojo_244399.jpg",
+    "role": "responsável",
+    "module": "relatórios/tutorial",
+    "title": "Points by Day",
+    "observation": "Etapa apresenta gráfico e comparação por dia, semana e mês.",
+    "monetization": "Sem nova oferta ou preço.",
+    "confidence": "alta"
+  },
+  {
+    "index": 37,
+    "file": "classdojo_244400.jpg",
+    "role": "responsável",
+    "module": "relatórios/tutorial",
+    "title": "Percent Positive",
+    "observation": "Etapa final apresenta relação de pontos positivos e Needs Work; botão Done.",
+    "monetization": "Sem nova oferta ou preço.",
+    "confidence": "alta"
+  },
+  {
+    "index": 38,
+    "file": "classdojo_244402.jpg",
+    "role": "responsável",
+    "module": "relatórios",
+    "title": "Relatório sem pontos",
+    "observation": "Filtros por fonte/período, CTA Give Points, histórico, totais School/Home/All e habilidades de destaque com zero.",
+    "monetization": "Contexto Plus no fluxo; imagem não prova preço nem gating.",
+    "confidence": "alta"
+  },
+  {
+    "index": 39,
+    "file": "classdojo_244404.jpg",
+    "role": "responsável",
+    "module": "pontos domésticos",
+    "title": "Give home points: tutorial",
+    "observation": "Avatar, saldo Home points, tabs Positive/Needs Work e grade de hábitos; tooltip orienta tocar para pontuar; CTA Give a reward.",
+    "monetization": "Uso doméstico após assinatura; sem preço na tela.",
+    "confidence": "alta"
+  },
+  {
+    "index": 40,
+    "file": "classdojo_244406.jpg",
+    "role": "responsável",
+    "module": "pontos domésticos",
+    "title": "You gave your first point",
+    "observation": "Sheet celebra o primeiro ponto e esclarece que professores não veem pontos de casa; botão Got it.",
+    "monetization": "Reforça separação casa/escola; sem nova oferta.",
+    "confidence": "alta"
+  },
+  {
+    "index": 41,
+    "file": "classdojo_244408.jpg",
+    "role": "responsável",
+    "module": "pontos domésticos",
+    "title": "Convite para trocar pontos por recompensa",
+    "observation": "Saldo de dois pontos em Home points; tooltip aponta botão Give a reward.",
+    "monetization": "Sem preço; usa saldo virtual doméstico.",
+    "confidence": "alta"
+  },
+  {
+    "index": 42,
+    "file": "classdojo_244410.jpg",
+    "role": "responsável",
+    "module": "recompensas domésticas",
+    "title": "Rewards",
+    "observation": "Grade com custo em pontos: High five, Candy, Sticker e Dance party; Edit e New Reward.",
+    "monetization": "Recompensas de vida real com custo virtual, sem compra monetária visível.",
+    "confidence": "alta"
+  },
+  {
+    "index": 43,
+    "file": "classdojo_244412.jpg",
+    "role": "responsável",
+    "module": "recompensas domésticas",
+    "title": "Award High five?",
+    "observation": "Modal confirma concessão de High five ao custo de dois pontos, com Award e fechar.",
+    "monetization": "Confirma gasto de pontos virtuais, não dinheiro.",
+    "confidence": "alta"
+  },
+  {
+    "index": 44,
+    "file": "classdojo_244413.jpg",
+    "role": "responsável",
+    "module": "recompensas domésticas",
+    "title": "Celebração após recompensa",
+    "observation": "Tela Rewards com confete e cartões esmaecidos; saldo exibido ainda mostra dois, portanto não comprova atualização exata de saldo nesta captura.",
+    "monetization": "Sem nova cobrança visível.",
+    "confidence": "alta"
+  },
+  {
+    "index": 45,
+    "file": "classdojo_244415.jpg",
+    "role": "responsável",
+    "module": "recompensas domésticas/edição",
+    "title": "New Reward: nome e emoji",
+    "observation": "Editor de recompensa com nome Ice Cream, campo de custo e seletor de emoji aberto.",
+    "monetization": "Permite personalização; sem preço monetário.",
+    "confidence": "alta"
+  },
+  {
+    "index": 46,
+    "file": "classdojo_244416.jpg",
+    "role": "responsável",
+    "module": "recompensas domésticas/edição",
+    "title": "New Reward: emoji de comida",
+    "observation": "Seletor de emoji na categoria Food sobre o editor.",
+    "monetization": "Sem monetização adicional visível.",
+    "confidence": "alta"
+  },
+  {
+    "index": 47,
+    "file": "classdojo_244418.jpg",
+    "role": "responsável",
+    "module": "recompensas domésticas/edição",
+    "title": "New Reward: Taco",
+    "observation": "Recompensa com emoji taco, nome e custo de um ponto; Save ativo e teclado numérico.",
+    "monetization": "Custo em pontos, não preço.",
+    "confidence": "alta"
+  },
+  {
+    "index": 48,
+    "file": "classdojo_244420.jpg",
+    "role": "responsável",
+    "module": "recompensas domésticas/edição",
+    "title": "Rewards: modo editar",
+    "observation": "Grade com botões vermelhos de exclusão em cada recompensa, Done e New Reward.",
+    "monetization": "Sem cobrança visível.",
+    "confidence": "alta"
+  },
+  {
+    "index": 49,
+    "file": "classdojo_244422.jpg",
+    "role": "responsável",
+    "module": "recompensas domésticas/edição",
+    "title": "Delete reward?",
+    "observation": "Alerta informa exclusão permanente para todas as crianças, responsáveis e familiares; ações Delete/Keep.",
+    "monetization": "Sem cobrança; confirma alcance familiar da alteração.",
+    "confidence": "alta"
+  },
+  {
+    "index": 50,
+    "file": "classdojo_244424.jpg",
+    "role": "responsável",
+    "module": "pontos domésticos",
+    "title": "Ponto concedido com desfazer",
+    "observation": "Toast informa +1 por Helping e apresenta desfazer; saldo Home points de um e grade de habilidades.",
+    "monetization": "Saldo virtual; sem nova oferta monetária.",
+    "confidence": "alta"
+  }
+]

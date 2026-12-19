@@ -1,0 +1,576 @@
+{
+  "data": [
+    {
+      "id": "552602056",
+      "type": "apps",
+      "href": "/v1/catalog/us/apps/552602056?l=en-US",
+      "attributes": {
+        "artistName": "ClassDojo, Inc.",
+        "chartPositions": {
+          "appStore": {
+            "chart": "top-free",
+            "chartLink": "https://apps.apple.com/us/charts/iphone/education-apps/6017",
+            "genre": 6017,
+            "genreName": "Education",
+            "genreShortName": "Education",
+            "position": 21
+          },
+          "messages": {
+            "chart": "top-free",
+            "chartLink": "https://apps.apple.com/us/charts/iphone/education-apps/6017",
+            "genre": 6017,
+            "genreName": "Education",
+            "genreShortName": "Education",
+            "position": 17
+          }
+        },
+        "contentRatingsBySystem": {
+          "appsApple": {
+            "name": "4+",
+            "rank": 1,
+            "value": 100
+          }
+        },
+        "deviceFamilies": [
+          "iphone",
+          "ipad"
+        ],
+        "familyShareEnabledDate": "0001-04-23T00:00:00Z",
+        "firstVersionSupportingInAppPurchaseApi": "4.30",
+        "genreDisplayName": "Education",
+        "hasEula": false,
+        "isFirstPartyHideableApp": false,
+        "isIOSBinaryMacOSCompatible": true,
+        "isPreorder": false,
+        "name": "ClassDojo",
+        "platformAttributes": {},
+        "reviewsRestricted": false,
+        "sellerLabel": "Seller",
+        "supportsArcade": false,
+        "supportsStreamlinedBuy": true,
+        "url": "https://apps.apple.com/us/app/classdojo/id552602056",
+        "userRating": {
+          "ariaLabelForRatings": "4.8 stars",
+          "ratingCount": 4113780,
+          "ratingCountList": [
+            51609,
+            23504,
+            64639,
+            217692,
+            3756336
+          ],
+          "value": 4.8
+        },
+        "usesLocationBackgroundMode": false
+      },
+      "relationships": {
+        "developer": {
+          "href": "/v1/catalog/us/apps/552602056/developer?l=en-US",
+          "data": [
+            {
+              "id": "552602059",
+              "type": "developers",
+              "href": "/v1/catalog/us/developers/552602059?l=en-US"
+            }
+          ]
+        },
+        "genres": {
+          "href": "/v1/catalog/us/apps/552602056/genres?l=en-US",
+          "data": [
+            {
+              "id": "6017",
+              "type": "genres",
+              "href": "/v1/catalog/us/genres/6017?l=en-US",
+              "attributes": {
+                "name": "Education",
+                "parentId": "36",
+                "parentName": "App Store",
+                "url": "https://itunes.apple.com/us/genre/id6017"
+              }
+            },
+            {
+              "id": "6007",
+              "type": "genres",
+              "href": "/v1/catalog/us/genres/6007?l=en-US",
+              "attributes": {
+                "name": "Productivity",
+                "parentId": "36",
+                "parentName": "App Store",
+                "url": "https://itunes.apple.com/us/genre/id6007"
+              }
+            }
+          ]
+        }
+      },
+      "views": {
+        "top-in-app-purchasables": {
+          "href": "/v1/catalog/us/apps/552602056/view/top-in-app-purchasables?l=en-US",
+          "next": "/v1/catalog/us/apps/552602056/view/top-in-app-purchasables?l=en-US&offset=10",
+          "data": [
+            {
+              "id": "1330600759",
+              "type": "in-apps",
+              "href": "/v1/catalog/us/in-apps/1330600759?l=en-US",
+              "attributes": {
+                "description": {
+                  "standard": "Monthly subscription for ClassDojo Plus Basic"
+                },
+                "editorialArtwork": {},
+                "icuLocale": "en_US@currency=USD",
+                "isFamilyShareable": false,
+                "isMerchandisedEnabled": false,
+                "isMerchandisedVisibleByDefault": false,
+                "isSubscription": true,
+                "name": "ClassDojo Plus Basic",
+                "offerName": "com.classdojo.storekit.afterschool.monthly",
+                "offers": [
+                  {
+                    "assets": [],
+                    "buyParams": "productType=A&price=9990&salableAdamId=1330600759&pricingParameters=STDQ&pg=default&offerName=com.classdojo.storekit.afterschool.monthly&appAdamId=552602056",
+                    "currencyCode": "USD",
+                    "discounts": [
+                      {
+                        "modeType": "FreeTrial",
+                        "numOfPeriods": 1,
+                        "offerId": "Default_Intro_Offer_1330600759_FreeTrial_P7D_1",
+                        "price": 0,
+                        "priceFormatted": "$0.00",
+                        "priceString": "0",
+                        "recurringSubscriptionPeriod": "P7D",
+                        "type": "IntroOffer"
+                      }
+                    ],
+                    "price": 9.99,
+                    "priceFormatted": "$9.99",
+                    "priceString": "9.99",
+                    "recurringSubscriptionPeriod": "P1M",
+                    "type": "buy"
+                  }
+                ],
+                "releaseDate": "2009-06-17",
+                "subscriptionFamilyId": "20431159",
+                "subscriptionFamilyName": "ClassDojo Plus",
+                "subscriptionFamilyRank": 3,
+                "url": "https://apps.apple.com/us/app/classdojo-plus-basic/id552602056"
+              }
+            },
+            {
+              "id": "1382870714",
+              "type": "in-apps",
+              "href": "/v1/catalog/us/in-apps/1382870714?l=en-US",
+              "attributes": {
+                "artwork": {
+                  "bgColor": "9a6dff",
+                  "height": 1024,
+                  "textColor1": "141516",
+                  "textColor2": "161616",
+                  "textColor3": "2f2645",
+                  "textColor4": "312845",
+                  "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/46/5b/1c/465b1c9a-f031-90b6-c7a8-d95d1d8ba313/db62c480-89e0-4103-a17f-8eaa2f84b8fa_ClassDojo_Plus_Thumbnail.png/{w}x{h}{c}.{f}",
+                  "width": 1024
+                },
+                "description": {
+                  "standard": "Annual subscription for ClassDojo Plus Basic"
+                },
+                "editorialArtwork": {},
+                "icuLocale": "en_US@currency=USD",
+                "isFamilyShareable": false,
+                "isMerchandisedEnabled": false,
+                "isMerchandisedVisibleByDefault": false,
+                "isSubscription": true,
+                "name": "ClassDojo Plus Basic",
+                "offerName": "com.classdojo.storekit.afterschool.annual",
+                "offers": [
+                  {
+                    "assets": [],
+                    "buyParams": "productType=A&price=69990&salableAdamId=1382870714&pricingParameters=STDQ&pg=default&offerName=com.classdojo.storekit.afterschool.annual&appAdamId=552602056",
+                    "currencyCode": "USD",
+                    "discounts": [
+                      {
+                        "modeType": "FreeTrial",
+                        "numOfPeriods": 1,
+                        "offerId": "Default_Intro_Offer_1382870714_FreeTrial_P7D_1",
+                        "price": 0,
+                        "priceFormatted": "$0.00",
+                        "priceString": "0",
+                        "recurringSubscriptionPeriod": "P7D",
+                        "type": "IntroOffer"
+                      }
+                    ],
+                    "price": 69.99,
+                    "priceFormatted": "$69.99",
+                    "priceString": "69.99",
+                    "recurringSubscriptionPeriod": "P1Y",
+                    "type": "buy"
+                  }
+                ],
+                "releaseDate": "2009-06-17",
+                "subscriptionFamilyId": "20431159",
+                "subscriptionFamilyName": "ClassDojo Plus",
+                "subscriptionFamilyRank": 3,
+                "url": "https://apps.apple.com/us/app/classdojo-plus-basic/id552602056"
+              }
+            },
+            {
+              "id": "6476945177",
+              "type": "in-apps",
+              "href": "/v1/catalog/us/in-apps/6476945177?l=en-US",
+              "attributes": {
+                "description": {
+                  "standard": "Monthly subscription for ClassDojo Plus Basic"
+                },
+                "editorialArtwork": {},
+                "icuLocale": "en_US@currency=USD",
+                "isFamilyShareable": false,
+                "isMerchandisedEnabled": false,
+                "isMerchandisedVisibleByDefault": false,
+                "isSubscription": true,
+                "name": "ClassDojo Plus Basic",
+                "offerName": "classdojo.plus.us_price_test_feb2024.b.monthly",
+                "offers": [
+                  {
+                    "assets": [],
+                    "buyParams": "productType=A&price=9990&salableAdamId=6476945177&pricingParameters=STDQ&pg=default&offerName=classdojo.plus.us_price_test_feb2024.b.monthly&appAdamId=552602056",
+                    "currencyCode": "USD",
+                    "price": 9.99,
+                    "priceFormatted": "$9.99",
+                    "priceString": "9.99",
+                    "recurringSubscriptionPeriod": "P1M",
+                    "type": "buy"
+                  }
+                ],
+                "releaseDate": "2009-06-17",
+                "subscriptionFamilyId": "20431159",
+                "subscriptionFamilyName": "ClassDojo Plus",
+                "subscriptionFamilyRank": 3,
+                "url": "https://apps.apple.com/us/app/classdojo-plus-basic/id552602056"
+              }
+            },
+            {
+              "id": "1485609891",
+              "type": "in-apps",
+              "href": "/v1/catalog/us/in-apps/1485609891?l=en-US",
+              "attributes": {
+                "description": {
+                  "standard": "Monthly subscription for ClassDojo Plus Basic"
+                },
+                "editorialArtwork": {},
+                "icuLocale": "en_US@currency=USD",
+                "isFamilyShareable": false,
+                "isMerchandisedEnabled": false,
+                "isMerchandisedVisibleByDefault": false,
+                "isSubscription": true,
+                "name": "ClassDojo Plus Basic",
+                "offerName": "com.classdojo.storekit.beyondschool.monthly.30day",
+                "offers": [
+                  {
+                    "assets": [],
+                    "buyParams": "productType=A&price=8990&salableAdamId=1485609891&pricingParameters=STDQ&pg=default&offerName=com.classdojo.storekit.beyondschool.monthly.30day&appAdamId=552602056",
+                    "currencyCode": "USD",
+                    "discounts": [
+                      {
+                        "modeType": "FreeTrial",
+                        "numOfPeriods": 1,
+                        "offerId": "Default_Intro_Offer_1485609891_FreeTrial_P7D_1",
+                        "price": 0,
+                        "priceFormatted": "$0.00",
+                        "priceString": "0",
+                        "recurringSubscriptionPeriod": "P7D",
+                        "type": "IntroOffer"
+                      }
+                    ],
+                    "price": 8.99,
+                    "priceFormatted": "$8.99",
+                    "priceString": "8.99",
+                    "recurringSubscriptionPeriod": "P1M",
+                    "type": "buy"
+                  }
+                ],
+                "releaseDate": "2009-06-17",
+                "subscriptionFamilyId": "20431159",
+                "subscriptionFamilyName": "ClassDojo Plus",
+                "subscriptionFamilyRank": 3,
+                "url": "https://apps.apple.com/us/app/classdojo-plus-basic/id552602056"
+              }
+            },
+            {
+              "id": "6744416183",
+              "type": "in-apps",
+              "href": "/v1/catalog/us/in-apps/6744416183?l=en-US",
+              "attributes": {
+                "description": {
+                  "standard": "Monthly subscription for Dojo Sparks"
+                },
+                "editorialArtwork": {},
+                "icuLocale": "en_US@currency=USD",
+                "isFamilyShareable": false,
+                "isMerchandisedEnabled": false,
+                "isMerchandisedVisibleByDefault": false,
+                "isSubscription": true,
+                "name": "Dojo Sparks",
+                "offerName": "com.classdojo.storekit.sparks.monthly2",
+                "offers": [
+                  {
+                    "assets": [],
+                    "buyParams": "productType=A&price=9990&salableAdamId=6744416183&pricingParameters=STDQ&pg=default&offerName=com.classdojo.storekit.sparks.monthly2&appAdamId=552602056",
+                    "currencyCode": "USD",
+                    "discounts": [
+                      {
+                        "modeType": "FreeTrial",
+                        "numOfPeriods": 1,
+                        "offerId": "Default_Intro_Offer_6744416183_FreeTrial_P7D_1",
+                        "price": 0,
+                        "priceFormatted": "$0.00",
+                        "priceString": "0",
+                        "recurringSubscriptionPeriod": "P7D",
+                        "type": "IntroOffer"
+                      }
+                    ],
+                    "price": 9.99,
+                    "priceFormatted": "$9.99",
+                    "priceString": "9.99",
+                    "recurringSubscriptionPeriod": "P1M",
+                    "type": "buy"
+                  }
+                ],
+                "releaseDate": "2009-06-17",
+                "subscriptionFamilyId": "21646607",
+                "subscriptionFamilyName": "Dojo Sparks",
+                "subscriptionFamilyRank": 1,
+                "url": "https://apps.apple.com/us/app/dojo-sparks/id552602056"
+              }
+            },
+            {
+              "id": "1363566605",
+              "type": "in-apps",
+              "href": "/v1/catalog/us/in-apps/1363566605?l=en-US",
+              "attributes": {
+                "description": {
+                  "standard": "Monthly subscription for ClassDojo Plus Basic"
+                },
+                "editorialArtwork": {},
+                "icuLocale": "en_US@currency=USD",
+                "isFamilyShareable": false,
+                "isMerchandisedEnabled": false,
+                "isMerchandisedVisibleByDefault": false,
+                "isSubscription": true,
+                "name": "ClassDojo Plus Basic",
+                "offerName": "com.classdojo.storekit.afterschool.monthly.299",
+                "offers": [
+                  {
+                    "assets": [],
+                    "buyParams": "productType=A&price=7990&salableAdamId=1363566605&pricingParameters=STDQ&pg=default&offerName=com.classdojo.storekit.afterschool.monthly.299&appAdamId=552602056",
+                    "currencyCode": "USD",
+                    "discounts": [
+                      {
+                        "modeType": "FreeTrial",
+                        "numOfPeriods": 1,
+                        "offerId": "Default_Intro_Offer_1363566605_FreeTrial_P7D_1",
+                        "price": 0,
+                        "priceFormatted": "$0.00",
+                        "priceString": "0",
+                        "recurringSubscriptionPeriod": "P7D",
+                        "type": "IntroOffer"
+                      }
+                    ],
+                    "price": 7.99,
+                    "priceFormatted": "$7.99",
+                    "priceString": "7.99",
+                    "recurringSubscriptionPeriod": "P1M",
+                    "type": "buy"
+                  }
+                ],
+                "releaseDate": "2009-06-17",
+                "subscriptionFamilyId": "20431159",
+                "subscriptionFamilyName": "ClassDojo Plus",
+                "subscriptionFamilyRank": 3,
+                "url": "https://apps.apple.com/us/app/classdojo-plus-basic/id552602056"
+              }
+            },
+            {
+              "id": "1439260566",
+              "type": "in-apps",
+              "href": "/v1/catalog/us/in-apps/1439260566?l=en-US",
+              "attributes": {
+                "description": {
+                  "standard": "Monthly subscription for ClassDojo Plus Basic"
+                },
+                "editorialArtwork": {},
+                "icuLocale": "en_US@currency=USD",
+                "isFamilyShareable": false,
+                "isMerchandisedEnabled": false,
+                "isMerchandisedVisibleByDefault": false,
+                "isSubscription": true,
+                "name": "ClassDojo Plus Basic",
+                "offerName": "com.classdojo.storekit.premium.monthly.799.no_trial",
+                "offers": [
+                  {
+                    "assets": [],
+                    "buyParams": "productType=A&price=7990&salableAdamId=1439260566&pricingParameters=STDQ&pg=default&offerName=com.classdojo.storekit.premium.monthly.799.no_trial&appAdamId=552602056",
+                    "currencyCode": "USD",
+                    "price": 7.99,
+                    "priceFormatted": "$7.99",
+                    "priceString": "7.99",
+                    "recurringSubscriptionPeriod": "P1M",
+                    "type": "buy"
+                  }
+                ],
+                "releaseDate": "2009-06-17",
+                "subscriptionFamilyId": "20431159",
+                "subscriptionFamilyName": "ClassDojo Plus",
+                "subscriptionFamilyRank": 3,
+                "url": "https://apps.apple.com/us/app/classdojo-plus-basic/id552602056"
+              }
+            },
+            {
+              "id": "6476945154",
+              "type": "in-apps",
+              "href": "/v1/catalog/us/in-apps/6476945154?l=en-US",
+              "attributes": {
+                "description": {
+                  "standard": "Annual subscription for ClassDojo Plus Basic"
+                },
+                "editorialArtwork": {},
+                "icuLocale": "en_US@currency=USD",
+                "isFamilyShareable": false,
+                "isMerchandisedEnabled": false,
+                "isMerchandisedVisibleByDefault": false,
+                "isSubscription": true,
+                "name": "ClassDojo Plus Basic",
+                "offerName": "classdojo.plus.us_price_test_feb2024.b.annual",
+                "offers": [
+                  {
+                    "assets": [],
+                    "buyParams": "productType=A&price=69990&salableAdamId=6476945154&pricingParameters=STDQ&pg=default&offerName=classdojo.plus.us_price_test_feb2024.b.annual&appAdamId=552602056",
+                    "currencyCode": "USD",
+                    "discounts": [
+                      {
+                        "modeType": "FreeTrial",
+                        "numOfPeriods": 1,
+                        "offerId": "Default_Intro_Offer_6476945154_FreeTrial_P7D_1",
+                        "price": 0,
+                        "priceFormatted": "$0.00",
+                        "priceString": "0",
+                        "recurringSubscriptionPeriod": "P7D",
+                        "type": "IntroOffer"
+                      }
+                    ],
+                    "price": 69.99,
+                    "priceFormatted": "$69.99",
+                    "priceString": "69.99",
+                    "recurringSubscriptionPeriod": "P1Y",
+                    "type": "buy"
+                  }
+                ],
+                "releaseDate": "2009-06-17",
+                "subscriptionFamilyId": "20431159",
+                "subscriptionFamilyName": "ClassDojo Plus",
+                "subscriptionFamilyRank": 3,
+                "url": "https://apps.apple.com/us/app/classdojo-plus-basic/id552602056"
+              }
+            },
+            {
+              "id": "6476945392",
+              "type": "in-apps",
+              "href": "/v1/catalog/us/in-apps/6476945392?l=en-US",
+              "attributes": {
+                "description": {
+                  "standard": "Monthly subscription for ClassDojo Plus Basic"
+                },
+                "editorialArtwork": {},
+                "icuLocale": "en_US@currency=USD",
+                "isFamilyShareable": false,
+                "isMerchandisedEnabled": false,
+                "isMerchandisedVisibleByDefault": false,
+                "isSubscription": true,
+                "name": "ClassDojo Plus Basic",
+                "offerName": "classdojo.plus.us_price_test_feb2024.e.monthly",
+                "offers": [
+                  {
+                    "assets": [],
+                    "buyParams": "productType=A&price=10990&salableAdamId=6476945392&pricingParameters=STDQ&pg=default&offerName=classdojo.plus.us_price_test_feb2024.e.monthly&appAdamId=552602056",
+                    "currencyCode": "USD",
+                    "discounts": [
+                      {
+                        "modeType": "FreeTrial",
+                        "numOfPeriods": 1,
+                        "offerId": "Default_Intro_Offer_6476945392_FreeTrial_P7D_1",
+                        "price": 0,
+                        "priceFormatted": "$0.00",
+                        "priceString": "0",
+                        "recurringSubscriptionPeriod": "P7D",
+                        "type": "IntroOffer"
+                      }
+                    ],
+                    "price": 10.99,
+                    "priceFormatted": "$10.99",
+                    "priceString": "10.99",
+                    "recurringSubscriptionPeriod": "P1M",
+                    "type": "buy"
+                  }
+                ],
+                "releaseDate": "2009-06-17",
+                "subscriptionFamilyId": "20431159",
+                "subscriptionFamilyName": "ClassDojo Plus",
+                "subscriptionFamilyRank": 3,
+                "url": "https://apps.apple.com/us/app/classdojo-plus-basic/id552602056"
+              }
+            },
+            {
+              "id": "6476945327",
+              "type": "in-apps",
+              "href": "/v1/catalog/us/in-apps/6476945327?l=en-US",
+              "attributes": {
+                "description": {
+                  "standard": "Monthly subscription for ClassDojo Plus Basic"
+                },
+                "editorialArtwork": {},
+                "icuLocale": "en_US@currency=USD",
+                "isFamilyShareable": false,
+                "isMerchandisedEnabled": false,
+                "isMerchandisedVisibleByDefault": false,
+                "isSubscription": true,
+                "name": "ClassDojo Plus Basic",
+                "offerName": "classdojo.plus.us_price_test_feb2024.d.monthly",
+                "offers": [
+                  {
+                    "assets": [],
+                    "buyParams": "productType=A&price=6990&salableAdamId=6476945327&pricingParameters=STDQ&pg=default&offerName=classdojo.plus.us_price_test_feb2024.d.monthly&appAdamId=552602056",
+                    "currencyCode": "USD",
+                    "discounts": [
+                      {
+                        "modeType": "FreeTrial",
+                        "numOfPeriods": 1,
+                        "offerId": "Default_Intro_Offer_6476945327_FreeTrial_P7D_1",
+                        "price": 0,
+                        "priceFormatted": "$0.00",
+                        "priceString": "0",
+                        "recurringSubscriptionPeriod": "P7D",
+                        "type": "IntroOffer"
+                      }
+                    ],
+                    "price": 6.99,
+                    "priceFormatted": "$6.99",
+                    "priceString": "6.99",
+                    "recurringSubscriptionPeriod": "P1M",
+                    "type": "buy"
+                  }
+                ],
+                "releaseDate": "2009-06-17",
+                "subscriptionFamilyId": "20431159",
+                "subscriptionFamilyName": "ClassDojo Plus",
+                "subscriptionFamilyRank": 3,
+                "url": "https://apps.apple.com/us/app/classdojo-plus-basic/id552602056"
+              }
+            }
+          ]
+        }
+      },
+      "meta": {
+        "views": {
+          "order": []
+        }
+      }
+    }
+  ]
+}

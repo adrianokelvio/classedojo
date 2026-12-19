@@ -1,0 +1,46 @@
+{
+  "date": "2026-10-18",
+  "scope": "Expansão infantil funcional; dados fictícios locais; backend posterior",
+  "markdownFiles": 15,
+  "missingLocalLinks": [],
+  "catalogRows": 214,
+  "uniqueIds": 214,
+  "testFiles": 12,
+  "testsPassed": 94,
+  "typecheck": "passed",
+  "webBuild": "passed",
+  "expoWebExport": "passed",
+  "androidHermesExport": "passed",
+  "expoDependencyCheck": "passed — SDK 54",
+  "mobileCoreLintErrors": 0,
+  "mobileCoreLintWarnings": 0,
+  "webLintErrors": 0,
+  "webLintWarnings": 10,
+  "dependencyAudit": {
+    "total": 39,
+    "moderate": 16,
+    "high": 23,
+    "critical": 0
+  },
+  "independentReview": {
+    "status": "completed — confirmed findings fixed and retested",
+    "document": "revisao-mundo-infantil.md",
+    "mobileRoutesChecked": 214,
+    "viewportWidth": 390,
+    "scope": "URL, conteúdo e overflow; jornadas detalhadas de pets, jogos, pintura e persistência no relatório"
+  },
+  "nativeDeviceTested": false,
+  "backendIntegrated": false,
+  "railwayDeploymentId": "0fc46ac2-7c6b-4f30-9b8f-6419bc8a2dca",
+  "railwayDeploymentStatus": "SUCCESS",
+  "httpVerifiedAt": "2026-10-18T07:45:44.437074+00:00",
+  "publicBrowserChecks": [
+    "Painel mostra catálogo de 214 rotas",
+    "Escolha de Lumi e Folhinha confirmada e preservada após recarga",
+    "Memória inicia e responde a par incorreto",
+    "Meu dia renderiza o companheiro personalizado"
+  ],
+  "publicBrowserConsoleErrors": [],
+  "httpProof": "../../../deployment/http-mundo-infantil.json",
+  "visualProof": "capturas/mundo-infantil/railway-meu-dia.png"
+}

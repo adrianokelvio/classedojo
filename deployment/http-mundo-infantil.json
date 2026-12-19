@@ -1,0 +1,115 @@
+{
+  "deploymentId": "0fc46ac2-7c6b-4f30-9b8f-6419bc8a2dca",
+  "verifiedAt": "2026-10-18T07:45:44.437074+00:00",
+  "checks": [
+    {
+      "path": "/health",
+      "status": 200,
+      "type": "text/plain; charset=utf-8",
+      "bytes": 16
+    },
+    {
+      "path": "/",
+      "status": 200,
+      "type": "text/html; charset=utf-8",
+      "bytes": 679
+    },
+    {
+      "path": "/mobile/",
+      "status": 200,
+      "type": "text/html; charset=utf-8",
+      "bytes": 1318
+    },
+    {
+      "path": "/mobile/ALU-008",
+      "status": 200,
+      "type": "text/html; charset=utf-8",
+      "bytes": 1318
+    },
+    {
+      "path": "/mobile/ALU-031",
+      "status": 200,
+      "type": "text/html; charset=utf-8",
+      "bytes": 1318
+    },
+    {
+      "path": "/mobile/ALU-024",
+      "status": 200,
+      "type": "text/html; charset=utf-8",
+      "bytes": 1318
+    },
+    {
+      "path": "/mobile/ALU-033",
+      "status": 200,
+      "type": "text/html; charset=utf-8",
+      "bytes": 1318
+    },
+    {
+      "path": "/mobile/JOG-011",
+      "status": 200,
+      "type": "text/html; charset=utf-8",
+      "bytes": 1318
+    },
+    {
+      "path": "/mobile/JOG-013",
+      "status": 200,
+      "type": "text/html; charset=utf-8",
+      "bytes": 1318
+    },
+    {
+      "path": "/pets/capybara.png",
+      "status": 200,
+      "type": "image/png",
+      "bytes": 1367139
+    },
+    {
+      "path": "/assets/index-QsUMN5Ku.js",
+      "status": 200,
+      "type": "text/javascript; charset=utf-8",
+      "bytes": 698139
+    },
+    {
+      "path": "/assets/rolldown-runtime-WkwZ5CU-.js",
+      "status": 200,
+      "type": "text/javascript; charset=utf-8",
+      "bytes": 599
+    },
+    {
+      "path": "/assets/index-BQpcmGna.css",
+      "status": 200,
+      "type": "text/css; charset=utf-8",
+      "bytes": 144250
+    },
+    {
+      "path": "/mobile/favicon.ico",
+      "status": 200,
+      "type": "image/vnd.microsoft.icon",
+      "bytes": 14510
+    },
+    {
+      "path": "/mobile/_expo/static/js/web/entry-df4516afcdbacadde6b39288dd665be8.js",
+      "status": 200,
+      "type": "text/javascript; charset=utf-8",
+      "bytes": 1639551,
+      "sameAsLocalBuild": true
+    },
+    {
+      "path": "/mobile/assets/assets/pets/capybara.fa5fef25a7a812ab466a381729d033e9.png",
+      "status": 200,
+      "type": "image/png",
+      "bytes": 1367139
+    },
+    {
+      "path": "/mobile/assets/assets/pets/rabbit.885e0f69d4103d83f60b97466a58c81d.png",
+      "status": 200,
+      "type": "image/png",
+      "bytes": 1246842
+    },
+    {
+      "path": "/mobile/assets/assets/pets/jaguar.ef1beae024515207e0a8081cdeafa6d1.png",
+      "status": 200,
+      "type": "image/png",
+      "bytes": 1475566
+    }
+  ]
+}

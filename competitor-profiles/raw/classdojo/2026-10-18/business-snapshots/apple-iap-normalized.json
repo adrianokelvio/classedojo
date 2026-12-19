@@ -1,0 +1,222 @@
+[
+  {
+    "country": "br",
+    "id": "1382870714",
+    "name": "ClassDojo Plus Basic",
+    "product_id": "com.classdojo.storekit.afterschool.annual",
+    "period": "P1Y",
+    "price": "R$ 499,90",
+    "trial": "P7D",
+    "group": "ClassDojo Plus"
+  },
+  {
+    "country": "br",
+    "id": "1330600759",
+    "name": "ClassDojo Plus Basic",
+    "product_id": "com.classdojo.storekit.afterschool.monthly",
+    "period": "P1M",
+    "price": "R$ 59,90",
+    "trial": "P7D",
+    "group": "ClassDojo Plus"
+  },
+  {
+    "country": "br",
+    "id": "1482799799",
+    "name": "ClassDojo Plus Basic",
+    "product_id": "com.classdojo.storekit.afterschool.annual3",
+    "period": "P1Y",
+    "price": "R$ 249,90",
+    "trial": "P7D",
+    "group": "ClassDojo Plus"
+  },
+  {
+    "country": "br",
+    "id": "1461346210",
+    "name": "ClassDojo Plus Basic",
+    "product_id": "com.classdojo.storekit.afterschool.biannual",
+    "period": "P6M",
+    "price": "R$ 127,90",
+    "trial": "P7D",
+    "group": "ClassDojo Plus"
+  },
+  {
+    "country": "br",
+    "id": "1363566605",
+    "name": "ClassDojo Plus Basic",
+    "product_id": "com.classdojo.storekit.afterschool.monthly.299",
+    "period": "P1M",
+    "price": "R$ 44,90",
+    "trial": "P7D",
+    "group": "ClassDojo Plus"
+  },
+  {
+    "country": "br",
+    "id": "6748961394",
+    "name": "ClassDojo Plus Scholar",
+    "product_id": "classdojo.plus_academic.annual",
+    "period": "P1Y",
+    "price": "R$ 599,90",
+    "trial": "P7D",
+    "group": "ClassDojo Plus"
+  },
+  {
+    "country": "br",
+    "id": "1439260566",
+    "name": "ClassDojo Plus Basic",
+    "product_id": "com.classdojo.storekit.premium.monthly.799.no_trial",
+    "period": "P1M",
+    "price": "R$ 40,90",
+    "trial": null,
+    "group": "ClassDojo Plus"
+  },
+  {
+    "country": "br",
+    "id": "1485609891",
+    "name": "ClassDojo Plus Basic",
+    "product_id": "com.classdojo.storekit.beyondschool.monthly.30day",
+    "period": "P1M",
+    "price": "R$ 40,90",
+    "trial": "P7D",
+    "group": "ClassDojo Plus"
+  },
+  {
+    "country": "br",
+    "id": "6749009044",
+    "name": "ClassDojo Plus Scholar",
+    "product_id": "classdojo.plus_academic.monthly",
+    "period": "P1M",
+    "price": "R$ 99,90",
+    "trial": "P7D",
+    "group": "ClassDojo Plus"
+  },
+  {
+    "country": "br",
+    "id": "1650436472",
+    "name": "ClassDojo Plus Basic",
+    "product_id": "com.classdojo.storekit.afterschool.annual4",
+    "period": "P1Y",
+    "price": "R$ 1.499,90",
+    "trial": null,
+    "group": "ClassDojo Plus"
+  },
+  {
+    "country": "us",
+    "id": "1330600759",
+    "name": "ClassDojo Plus Basic",
+    "product_id": "com.classdojo.storekit.afterschool.monthly",
+    "period": "P1M",
+    "price": "$9.99",
+    "trial": "P7D",
+    "group": "ClassDojo Plus"
+  },
+  {
+    "country": "us",
+    "id": "1382870714",
+    "name": "ClassDojo Plus Basic",
+    "product_id": "com.classdojo.storekit.afterschool.annual",
+    "period": "P1Y",
+    "price": "$69.99",
+    "trial": "P7D",
+    "group": "ClassDojo Plus"
+  },
+  {
+    "country": "us",
+    "id": "6476945177",
+    "name": "ClassDojo Plus Basic",
+    "product_id": "classdojo.plus.us_price_test_feb2024.b.monthly",
+    "period": "P1M",
+    "price": "$9.99",
+    "trial": null,
+    "group": "ClassDojo Plus"
+  },
+  {
+    "country": "us",
+    "id": "1485609891",
+    "name": "ClassDojo Plus Basic",
+    "product_id": "com.classdojo.storekit.beyondschool.monthly.30day",
+    "period": "P1M",
+    "price": "$8.99",
+    "trial": "P7D",
+    "group": "ClassDojo Plus"
+  },
+  {
+    "country": "us",
+    "id": "6744416183",
+    "name": "Dojo Sparks",
+    "product_id": "com.classdojo.storekit.sparks.monthly2",
+    "period": "P1M",
+    "price": "$9.99",
+    "trial": "P7D",
+    "group": "Dojo Sparks"
+  },
+  {
+    "country": "us",
+    "id": "1363566605",
+    "name": "ClassDojo Plus Basic",
+    "product_id": "com.classdojo.storekit.afterschool.monthly.299",
+    "period": "P1M",
+    "price": "$7.99",
+    "trial": "P7D",
+    "group": "ClassDojo Plus"
+  },
+  {
+    "country": "us",
+    "id": "1439260566",
+    "name": "ClassDojo Plus Basic",
+    "product_id": "com.classdojo.storekit.premium.monthly.799.no_trial",
+    "period": "P1M",
+    "price": "$7.99",
+    "trial": null,
+    "group": "ClassDojo Plus"
+  },
+  {
+    "country": "us",
+    "id": "6476945154",
+    "name": "ClassDojo Plus Basic",
+    "product_id": "classdojo.plus.us_price_test_feb2024.b.annual",
+    "period": "P1Y",
+    "price": "$69.99",
+    "trial": "P7D",
+    "group": "ClassDojo Plus"
+  },
+  {
+    "country": "us",
+    "id": "6476945392",
+    "name": "ClassDojo Plus Basic",
+    "product_id": "classdojo.plus.us_price_test_feb2024.e.monthly",
+    "period": "P1M",
+    "price": "$10.99",
+    "trial": "P7D",
+    "group": "ClassDojo Plus"
+  },
+  {
+    "country": "us",
+    "id": "6476945327",
+    "name": "ClassDojo Plus Basic",
+    "product_id": "classdojo.plus.us_price_test_feb2024.d.monthly",
+    "period": "P1M",
+    "price": "$6.99",
+    "trial": "P7D",
+    "group": "ClassDojo Plus"
+  },
+  {
+    "country": "us",
+    "id": "6748961394",
+    "name": "ClassDojo Plus Scholar",
+    "product_id": "classdojo.plus_academic.annual",
+    "period": "P1Y",
+    "price": "$99.99",
+    "trial": "P7D",
+    "group": "ClassDojo Plus"
+  },
+  {
+    "country": "us",
+    "id": "6749009044",
+    "name": "ClassDojo Plus Scholar",
+    "product_id": "classdojo.plus_academic.monthly",
+    "period": "P1M",
+    "price": "$14.99",
+    "trial": "P7D",
+    "group": "ClassDojo Plus"
+  }
+]

@@ -1,0 +1,10 @@
+{
+  "checks": [
+    "Pintar, desfazer/refazer, cancelar/confirmar reset e desfazer reset preservam as cores ao guardar.",
+    "Reabrir atualiza o mesmo ID sem duplicar.",
+    "Duas obras persistem após recarga, com IDs distintos e activityId:null; atividades escolares intactas.",
+    "Excluir exige confirmação e retira somente a obra escolhida.",
+    "Guarda: continuar, guardar/recarga/reabrir com título e descartar conservando último rascunho."
+  ],
+  "errors": []
+}

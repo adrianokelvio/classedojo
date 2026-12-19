@@ -1,0 +1,64 @@
+[
+  {
+    "case": "invalid-json",
+    "id": "ACC-001",
+    "healthy": true,
+    "errors": []
+  },
+  {
+    "case": "future-version",
+    "id": "ACC-001",
+    "healthy": true,
+    "errors": []
+  },
+  {
+    "case": "null-post",
+    "id": "FAM-001",
+    "healthy": true,
+    "errors": []
+  },
+  {
+    "case": "null-message",
+    "id": "FAM-007",
+    "healthy": true,
+    "errors": []
+  },
+  {
+    "case": "null-student",
+    "id": "PRO-003",
+    "healthy": true,
+    "errors": []
+  },
+  {
+    "case": "null-activity",
+    "id": "FAM-012",
+    "healthy": true,
+    "errors": []
+  },
+  {
+    "case": "null-completed-runs",
+    "id": "ALU-021",
+    "healthy": true,
+    "errors": []
+  },
+  {
+    "case": "object-coins",
+    "id": "ALU-023",
+    "healthy": true,
+    "errors": []
+  },
+  {
+    "case": "invalid-record-array",
+    "id": "FAM-021",
+    "healthy": true,
+    "errors": []
+  },
+  {
+    "case": "empty-students-detail",
+    "id": "PRO-005",
+    "healthy": false,
+    "errors": [
+      "Cannot read properties of undefined (reading 'name')"
+    ]
+  }
+]

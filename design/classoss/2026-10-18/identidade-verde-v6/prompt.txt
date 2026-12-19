@@ -1,0 +1,34 @@
+Use case: precise-object-edit / identity-preserve.
+Asset: correction of the EXISTING Classoss GREEN BRAND BOARD, not a new branding direction.
+INPUT IMAGE 1 = EDIT TARGET. Preserve this exact landscape board's approved green palette, layout, lowercase classoss lettering, friendly Ossi facial identity, cream background, branding typography and existing app preview.
+INPUT IMAGE 2 = supporting reference only, the SAME Ossi in a white jiu-jitsu gi, with the belt CORRECTLY at the abdomen. Use it for the board's one full-body mascot in upper right.
+
+THE FOUNDER'S SPECIFIC CORRECTION:
+The little white strip and knot under the mascot's chin in the target's LOGO, SYMBOL, EXPRESSIONS, MONOCHROME marks, APP ICONS and tiny IN-APP HEADER looks like a belt around the neck. This is wrong. Correct the BRAND BOARD everywhere, not just the standalone 3D pet.
+
+MANDATORY SINGLE CONSISTENT RULE:
+For ALL logo symbols, expression portraits and app icons, use ONLY OSSI'S CLEAN HEAD with the tiny rounded ears, teal-green face, warm cream broad oval muzzle and familiar eyes. The silhouette ends neatly immediately below the chin. NO neck, NO bust, NO torso, NO green shoulders beneath the head, NO white strip, NO white V, NO white collar, NO scarf, NO necklace, NO necktie, NO bow, NO belt, NO knot and NO dangling white ends anywhere near these HEAD-ONLY marks. The cream oval MUZZLE stays unchanged; only remove the wrong neck garment and unnecessary shoulder crop. The head itself is the brand symbol. Keep these repeated head marks identical except facial expressions or monochrome treatment.
+
+APPLY THIS TO EVERY OCCURRENCE, including:
+1. Large head to the LEFT of the hero classoss wordmark.
+2. Isolated large head in the panel "Símbolo".
+3. ALL THREE heads in the "Expressões do Ossi" row. "Feliz": cheerful smiling face with curved happy eyes. "Piscando": exactly ONE eye closed in a wink, other eye open. "Animado": joyful open mouth. Faces remain same green pet with same ears/muzzle proportions. NO white cloth under any of these faces.
+4. BOTH one-colour logo marks in "Monocromático": head-only stencil shapes, preserving muzzle negative space and ears; no white tail or bow below face. Petrol on cream; cream on petrol.
+5. ALL THREE app icon thumbnails: same clean head-only Ossi, no body, no knot, no belt, no white V. Mint or deep green rounded-square backgrounds. Keep each pet centred with safe margin.
+6. The TINY PET LOGO LEFT OF classoss IN THE PHONE HEADER. It too MUST be a clean green-and-cream head only, without white neck element.
+7. Any small character crop on the phone welcome banner: if only head/upper body is visible, DO NOT move the waist belt into the crop. Belt may simply be out of frame. No neck accessory.
+
+ONE full-body character is allowed in the UPPER RIGHT. Match input2's white jiu-jitsu gi and anatomically clear WHITE BELT around the WAIST/ABDOMEN, with a front knot and two short hanging ends. Keep head, chest, waist and feet visible. Gi lapels cross over the chest, with enough torso height between muzzle and belt. The belt is FAR below the face, horizontally at the belly. This is the ONLY belt visible on the board. Friendly upright posture, soft matte3D style, calm educational character. Retain the small plant illustration context and small label "O mesmo companheiro.".
+No other costume, no black belts, no headband, no aggressive expression.
+
+PRESERVE EVERYTHING ELSE:
+- Same warm cream, mint and deep green visual family. Palette references #173F46, #16786F, #D9EFE4, #FFF8EE. Do not shift to blue/orange.
+- Friendly lowercase wordmark "classoss", same shape and visual weight. Do not redraw as an unrelated font or add a new symbol.
+- Exact tagline "Juntos, a gente evolui."
+- Section labels "Logomarca", "Símbolo", "Expressões do Ossi", "Feliz", "Piscando", "Animado", "Monocromático", "Ícone do app", "Na identidade do aplicativo".
+- Header "Classoss · Marca e aplicativo" and small "Estudo visual".
+- Keep existing family-home phone UI from target: "Olá, Ana!", "Lia · 2º ano A", plant-growing story imagery and green/cream styling. Only change the problematic mascot crops in header/banner.
+- Palette swatches labelled "Petróleo #173F46", "Verde #16786F", "Menta #D9EFE4", "Creme #FFF8EE".
+Maintain a clean landscape design board with hierarchy, precise alignment, comfortable whitespace and polished readable Portuguese. Do not add arrows or red correction annotations. Deliver the corrected board itself.
+
+Final self-check before rendering: every head-only symbol, every expression and every app icon has NOTHING WHITE HANGING BELOW THE CHIN. The muzzle is cream, the outer head is green, and below the chin there is just the board/icon background. The only belt belongs at the full-body mascot's abdomen.

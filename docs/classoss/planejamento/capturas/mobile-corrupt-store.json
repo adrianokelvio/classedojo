@@ -1,0 +1,79 @@
+[
+  {
+    "case": "invalid-json",
+    "id": "ACC-001",
+    "healthy": true,
+    "errors": [],
+    "body": "\nclassoss.\nDemonstração\n\nESCOLA, FAMÍLIA E DESCOBERTAS\nclassoss.\nJuntos, a gente\nevolui.\nPequenas conquistas, grandes conexões. A escola e a família mais perto de cada descoberta"
+  },
+  {
+    "case": "future-version",
+    "id": "ACC-001",
+    "healthy": true,
+    "errors": [],
+    "body": "\nclassoss.\nDemonstração\n\nESCOLA, FAMÍLIA E DESCOBERTAS\nclassoss.\nJuntos, a gente\nevolui.\nPequenas conquistas, grandes conexões. A escola e a família mais perto de cada descoberta"
+  },
+  {
+    "case": "null-post",
+    "id": "FAM-001",
+    "healthy": false,
+    "errors": [
+      "Cannot read properties of null (reading 'author')"
+    ],
+    "body": ""
+  },
+  {
+    "case": "null-message",
+    "id": "FAM-007",
+    "healthy": false,
+    "errors": [
+      "Cannot read properties of null (reading 'direction')"
+    ],
+    "body": ""
+  },
+  {
+    "case": "null-student",
+    "id": "PRO-003",
+    "healthy": false,
+    "errors": [
+      "Cannot read properties of null (reading 'id')"
+    ],
+    "body": ""
+  },
+  {
+    "case": "null-activity",
+    "id": "FAM-012",
+    "healthy": false,
+    "errors": [
+      "Cannot read properties of null (reading 'status')"
+    ],
+    "body": ""
+  },
+  {
+    "case": "null-completed-runs",
+    "id": "ALU-021",
+    "healthy": false,
+    "errors": [
+      "Cannot read properties of null (reading 'length')"
+    ],
+    "body": ""
+  },
+  {
+    "case": "object-coins",
+    "id": "ALU-023",
+    "healthy": false,
+    "errors": [
+      "Objects are not valid as a React child (found: object with keys {bad}). If you meant to render a collection of children, use an array instead."
+    ],
+    "body": ""
+  },
+  {
+    "case": "invalid-record-array",
+    "id": "FAM-021",
+    "healthy": false,
+    "errors": [
+      "p.state.records.FAM-021?.map is not a function"
+    ],
+    "body": ""
+  }
+]

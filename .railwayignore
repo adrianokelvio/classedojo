@@ -1,0 +1,11 @@
+node_modules/
+**/node_modules/
+**/dist/
+**/.expo/
+.git/
+.env*
+research/
+competitor-profiles/
+design/
+playwright-report/
+test-results/

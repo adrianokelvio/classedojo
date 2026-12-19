@@ -1,0 +1,14 @@
+{
+  "passed": [
+    "texto/header: guard impede saída; continuar conserva texto",
+    "texto/tab: guardar sai e recarga restaura rascunho",
+    "texto/ajuda: descartar conserva último rascunho salvo",
+    "texto/preview: salva e limpa guard sem confirmação duplicada",
+    "texto vazio intencional e replace-record com apenas última versão",
+    "desenho/header: continuar conserva a forma",
+    "desenho/tab: guardar restaura; editor sem mudanças não bloqueia saída",
+    "desenho/ajuda: descarte remove só alteração não salva",
+    "desenho/preview: sem guard residual; apenas último rascunho"
+  ],
+  "errors": []
+}

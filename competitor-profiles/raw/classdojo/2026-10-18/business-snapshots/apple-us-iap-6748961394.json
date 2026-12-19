@@ -1,0 +1,157 @@
+{
+  "data": [
+    {
+      "id": "6748961394",
+      "type": "in-apps",
+      "href": "/v1/catalog/us/in-apps/6748961394?l=en-US",
+      "attributes": {
+        "description": {
+          "standard": "Annual subscription for ClassDojo Plus Scholar"
+        },
+        "editorialArtwork": {},
+        "icuLocale": "en_US@currency=USD",
+        "isFamilyShareable": false,
+        "isMerchandisedEnabled": false,
+        "isMerchandisedVisibleByDefault": false,
+        "isSubscription": true,
+        "name": "ClassDojo Plus Scholar",
+        "offerName": "classdojo.plus_academic.annual",
+        "offers": [
+          {
+            "assets": [],
+            "buyParams": "productType=A&price=99990&salableAdamId=6748961394&pricingParameters=STDQ&pg=default&offerName=classdojo.plus_academic.annual&appAdamId=552602056",
+            "currencyCode": "USD",
+            "discounts": [
+              {
+                "modeType": "FreeTrial",
+                "numOfPeriods": 1,
+                "offerId": "Default_Intro_Offer_6748961394_FreeTrial_P7D_1",
+                "price": 0,
+                "priceFormatted": "$0.00",
+                "priceString": "0",
+                "recurringSubscriptionPeriod": "P7D",
+                "type": "IntroOffer"
+              }
+            ],
+            "price": 99.99,
+            "priceFormatted": "$99.99",
+            "priceString": "99.99",
+            "recurringSubscriptionPeriod": "P1Y",
+            "type": "buy"
+          }
+        ],
+        "releaseDate": "2009-06-17",
+        "subscriptionFamilyId": "20431159",
+        "subscriptionFamilyName": "ClassDojo Plus",
+        "subscriptionFamilyRank": 2,
+        "url": "https://apps.apple.com/us/app/classdojo-plus-scholar/id552602056"
+      },
+      "relationships": {
+        "app": {
+          "href": "/v1/catalog/us/in-apps/6748961394/app?l=en-US",
+          "data": [
+            {
+              "id": "552602056",
+              "type": "apps",
+              "href": "/v1/catalog/us/apps/552602056?l=en-US",
+              "attributes": {
+                "artistName": "ClassDojo, Inc.",
+                "chartPositions": {
+                  "appStore": {
+                    "chart": "top-free",
+                    "chartLink": "https://apps.apple.com/us/charts/iphone/education-apps/6017",
+                    "genre": 6017,
+                    "genreName": "Education",
+                    "genreShortName": "Education",
+                    "position": 21
+                  },
+                  "messages": {
+                    "chart": "top-free",
+                    "chartLink": "https://apps.apple.com/us/charts/iphone/education-apps/6017",
+                    "genre": 6017,
+                    "genreName": "Education",
+                    "genreShortName": "Education",
+                    "position": 17
+                  }
+                },
+                "contentRatingsBySystem": {
+                  "appsApple": {
+                    "name": "4+",
+                    "rank": 1,
+                    "value": 100
+                  }
+                },
+                "deviceFamilies": [
+                  "iphone",
+                  "ipad"
+                ],
+                "firstVersionSupportingInAppPurchaseApi": "4.30",
+                "genreDisplayName": "Education",
+                "isFirstPartyHideableApp": false,
+                "isIOSBinaryMacOSCompatible": true,
+                "isPreorder": false,
+                "name": "ClassDojo",
+                "platformAttributes": {},
+                "reviewsRestricted": false,
+                "supportsArcade": false,
+                "supportsStreamlinedBuy": true,
+                "url": "https://apps.apple.com/us/app/classdojo/id552602056",
+                "userRating": {
+                  "ariaLabelForRatings": "4.8 stars",
+                  "ratingCount": 4113780,
+                  "ratingCountList": [
+                    51609,
+                    23504,
+                    64639,
+                    217692,
+                    3756336
+                  ],
+                  "value": 4.8
+                }
+              },
+              "relationships": {
+                "developer": {
+                  "href": "/v1/catalog/us/apps/552602056/developer?l=en-US",
+                  "data": [
+                    {
+                      "id": "552602059",
+                      "type": "developers",
+                      "href": "/v1/catalog/us/developers/552602059?l=en-US"
+                    }
+                  ]
+                },
+                "genres": {
+                  "href": "/v1/catalog/us/apps/552602056/genres?l=en-US",
+                  "data": [
+                    {
+                      "id": "6017",
+                      "type": "genres",
+                      "href": "/v1/catalog/us/genres/6017?l=en-US",
+                      "attributes": {
+                        "name": "Education",
+                        "parentId": "36",
+                        "parentName": "App Store",
+                        "url": "https://itunes.apple.com/us/genre/id6017"
+                      }
+                    },
+                    {
+                      "id": "6007",
+                      "type": "genres",
+                      "href": "/v1/catalog/us/genres/6007?l=en-US",
+                      "attributes": {
+                        "name": "Productivity",
+                        "parentId": "36",
+                        "parentName": "App Store",
+                        "url": "https://itunes.apple.com/us/genre/id6007"
+                      }
+                    }
+                  ]
+                }
+              }
+            }
+          ]
+        }
+      }
+    }
+  ]
+}

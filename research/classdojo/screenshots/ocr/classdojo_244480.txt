@@ -1,0 +1,51 @@
+Tod =)
+
+Get caught up
+
+Key concepts
+
+Linear programming
+
+A mathematical method for finding the maximum
+
+or minimum value of a linear objective function
+
+subject to constraints represented by linear
+
+inequalities.
+
+Constraints
+
+Limitations or restrictions on the variables ina
+
+problem, often expressed as inequalities that must
+
+be satisfied simultaneously.
+
+Summation notation (sigma notation)
+
+A compact way to represent the sum of a series of
+
+terms using the symbol 2, where the expression
+
+shows the starting value (n=1) and ending value
+
+(100) of the index.
+
+Quadratic equation
+
+An equation of the form ax? + bx + c = O, where a, b,
+
+and care constants and a #0, which can be solved
+
+by factoring, completing the square, or using the
+
+quadratic formula.
+
+Important terms
+
+Objective function
+
+The function that needs to be maximized or
+
+MihiPAlIoIAA in A LARAAr REFAAREArArRINA ArAklam Lin
